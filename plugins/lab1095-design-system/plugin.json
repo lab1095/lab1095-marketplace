@@ -8,5 +8,28 @@
     "url": "https://lab1095.com.br"
   },
   "repository": "https://github.com/lab1095/lab1095-marketplace",
-  "license": "Proprietary"
+  "license": "Proprietary",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LAB1095 Design System",
+        "shortDescription": "Apply the LAB1095 brand",
+        "longDescription": "Create and review LAB1095 materials with brand identity, design tokens, assets, and channel guidance.",
+        "developerName": "LAB1095",
+        "category": "Design",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://lab1095.com.br",
+        "brandColor": "#282758",
+        "composerIcon": "./icon.png",
+        "logo": "./icon.png",
+        "defaultPrompt": [
+          "Create a LAB1095 presentation using the brand guidelines.",
+          "Review this design for LAB1095 brand consistency.",
+          "Help me apply LAB1095 design tokens to a dashboard."
+        ]
+      }
+    }
+  }
 }
