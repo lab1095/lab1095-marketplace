@@ -42,9 +42,9 @@ jobs:
           done
       - name: Validate Claude marketplace and plugins
         run: |
-          npx --yes @anthropic-ai/claude-code@2.1.271 plugin validate . --strict
+          npx --yes @anthropic-ai/claude-code@2.1.336 plugin validate . --strict
           node -e 'for (const p of require("./.claude-plugin/marketplace.json").plugins) console.log(p.source)' | while IFS= read -r dir; do
-            npx --yes @anthropic-ai/claude-code@2.1.271 plugin validate "$dir" --strict
+            npx --yes @anthropic-ai/claude-code@2.1.336 plugin validate "$dir" --strict
           done
       - name: Scan for secrets
         run: docker run --rm -v "$PWD:/repo:ro" ghcr.io/gitleaks/gitleaks:v8.30.0 git /repo --no-banner --redact
