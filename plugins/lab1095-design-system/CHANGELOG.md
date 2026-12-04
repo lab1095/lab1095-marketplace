@@ -1,20 +1,31 @@
 # Changelog
 
-This file follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
+All notable changes to the LAB1095 Design System plugin are documented here.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this plugin uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Release dates use the dates of the corresponding changes in Git history.
+
+## [Unreleased]
 
 ## [1.1.0] - 2026-12-04
 
 ### New!
 
-- Add portable Agent Plugins and Codex marketplace manifests for Rakazo and Codex.
+- Translated the skill, references, and docs to English.
+- Added Agent Plugins manifests and a Codex marketplace entry.
+- Added OpenAI interface metadata for the design system.
 
 ### Other stuff
 
-- Remove licensed Avenir font files and include licenses for the open fonts.
+- Removed the licensed Avenir Next LT Pro font files. Use the locally licensed brand font when available, or the DM Sans or Inter fallback.
+- Added SIL Open Font License texts for DM Sans and Architects Daughter.
 
 ## [1.0.0] - 2026-12-04
 
 ### New!
 
-- Introduce the LAB1095 design system plugin, tokens, assets, and brand audit.
-- Rename the plugin to lab1095-design-system and add an Antigravity manifest.
+- Added the design system skill, tokens, assets, and brand audit.
+- Renamed the plugin to lab1095-design-system and added an Antigravity manifest.
+
+[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.1.0...HEAD
+[1.1.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.0.0...lab1095-design-system@1.1.0
+[1.0.0]: https://github.com/lab1095/lab1095-marketplace/releases/tag/lab1095-design-system@1.0.0
