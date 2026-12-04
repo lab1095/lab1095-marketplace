@@ -11,6 +11,13 @@
       "description": "LAB1095 brand identity, design tokens, visual assets, voice, and channel guidance.",
       "version": "1.1.0",
       "category": "design"
+    },
+    {
+      "name": "lab1095-cloudflare",
+      "source": "./plugins/lab1095-cloudflare",
+      "description": "Manage LAB1095 Cloudflare accounts through Cloudflare's official MCP server.",
+      "version": "1.0.0",
+      "category": "development"
     }
   ]
 }

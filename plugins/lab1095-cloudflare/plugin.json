@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lab1095-cloudflare",
+  "version": "1.0.0",
+  "description": "Manage LAB1095 Cloudflare accounts through Cloudflare's official MCP server.",
+  "author": {
+    "name": "LAB1095",
+    "url": "https://lab1095.com.br"
+  },
+  "repository": "https://github.com/lab1095/lab1095-marketplace",
+  "license": "Proprietary",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LAB1095 Cloudflare",
+        "shortDescription": "Work with Cloudflare",
+        "longDescription": "Inspect and manage DNS, Workers, tunnels, and other Cloudflare resources through Cloudflare's official MCP server, signed in with your own Cloudflare account.",
+        "developerName": "LAB1095",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://lab1095.com.br",
+        "brandColor": "#282758",
+        "composerIcon": "./icon.png",
+        "logo": "./icon.png",
+        "defaultPrompt": [
+          "List the DNS records for lab1095.dev.",
+          "Show the status of our Cloudflare tunnels.",
+          "Which Workers are deployed in our Cloudflare account?"
+        ]
+      }
+    }
+  }
+}

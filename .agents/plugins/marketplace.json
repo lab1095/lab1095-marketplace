@@ -16,6 +16,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Design"
+    },
+    {
+      "name": "lab1095-cloudflare",
+      "version": "1.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lab1095-cloudflare"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }
