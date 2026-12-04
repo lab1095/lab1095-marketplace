@@ -21,9 +21,9 @@ Add the repository as a plugin marketplace and choose `lab1095-cloudflare`. Sign
 
 ### Rakazo
 
-1. Choose **Connect apps → + → From GitHub**.
-2. Paste `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-cloudflare`.
-3. Choose **Connect**, then **Sign in** and approve access in Cloudflare.
+1. Open **Connect apps**, search for `LAB1095`, and choose **Add** on **LAB1095 Cloudflare**. On instances without the catalog entry, choose **+ → From GitHub** and paste `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-cloudflare`.
+2. Choose **Connect**, then **Sign in** and approve access in Cloudflare.
+3. Choose **Add skills**. **Connect** installs only the server; the skill is added separately.
 4. The server starts with no bots. Open **+ → Manage MCP servers** and change `lab1095-cloudflare: cloudflare` from **No bots** to **All bots**.
 
 Do not choose **Install for organization**: it shares one login.

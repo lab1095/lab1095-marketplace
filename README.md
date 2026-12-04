@@ -28,13 +28,17 @@ Add the design system using `https://github.com/lab1095/lab1095-marketplace/plug
 
 ### Rakazo
 
-Use **Connect apps → + → From GitHub** and paste a plugin folder link:
+On the LAB1095 Rakazo instance the plugins are in the catalog. Search for `LAB1095` in **Connect apps** (Workspace, Cloudflare) or in **Skills** (Design System) and choose **Add**. Plugins with apps install only the apps when you choose **Connect**; choose **Add skills** on the plugin page to add their skills too.
+
+On other instances, use **Connect apps → + → From GitHub** and paste a plugin folder link:
 
 - Design system: `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-design-system`
 - Workspace: `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-workspace`
 - Cloudflare: `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-cloudflare`
 
 Rakazo installs only the skill text. The design system assets, tokens, and scripts are available in Claude Code, Codex, and Antigravity but not in Rakazo. For workspace connections choose **Connect**, then sign in to each server. See the [workspace instructions](plugins/lab1095-workspace/README.md). Workspace is Rakazo only for now because its relays accept only Rakazo's OAuth callback.
+
+Catalog entries are pinned to the reviewed commit. After a release, resubmit the plugin to the instance and approve it again so the catalog serves the new version.
 
 ## Contributing
 

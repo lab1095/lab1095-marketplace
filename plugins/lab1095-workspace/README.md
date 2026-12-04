@@ -12,9 +12,9 @@ The plugin connects four servers:
 ## Connect in Rakazo
 
 1. If you previously added any of these servers manually by URL, delete those connections first to avoid duplicates.
-2. Choose **Connect apps → + → From GitHub**.
-3. Paste `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-workspace`.
-4. Choose **Connect**, then **Sign in** on each of the four servers (Google three times, then Slack).
+2. Open **Connect apps**, search for `LAB1095`, and choose **Add** on **LAB1095 Workspace**. On instances without the catalog entry, choose **+ → From GitHub** and paste `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-workspace`.
+3. Choose **Connect**, then **Sign in** on each of the four servers (Google three times, then Slack).
+4. Choose **Add skills**. **Connect** installs only the servers; the skill is added separately.
 5. The servers start with no bots. Open **+ → Manage MCP servers** and change each `lab1095-workspace` server from **No bots** to **All bots**. (Or press **Use in this bot** on each server to enable it for the current bot only.)
 6. Test it: ask your bot for your unread email count, your next meeting, and three Slack channel names.
 
