@@ -1,0 +1,50 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd6c # v6.0.2
+        with:
+          fetch-depth: 0
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+        with:
+          bun-version: 1.4.5
+      - run: bun install --frozen-lockfile
+      - name: Validate commit messages
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [ "$BASE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            BASE_SHA=$(git rev-list --max-parents=0 "$HEAD_SHA" | tail -1)
+          fi
+          bun commitlint --from "$BASE_SHA" --to "$HEAD_SHA" --verbose
+      - run: bun run validate
+      - run: bun test
+      - name: Validate Agent Plugins manifests
+        run: |
+          curl -fsSL https://agent-plugins.org/schemas/1.0.0/plugin.schema.json -o "$RUNNER_TEMP/plugin.schema.json"
+          curl -fsSL https://agent-plugins.org/schemas/1.0.0/mcp.schema.json -o "$RUNNER_TEMP/mcp.schema.json"
+          for file in plugins/*/plugin.json; do
+            npx --yes ajv-cli@5.0.0 validate --spec=draft2020 -s "$RUNNER_TEMP/plugin.schema.json" -d "$file"
+          done
+          for file in plugins/*/mcp.json; do
+            [ -f "$file" ] || continue
+            npx --yes ajv-cli@5.0.0 validate --spec=draft2020 -s "$RUNNER_TEMP/mcp.schema.json" -d "$file"
+          done
+      - name: Validate Claude marketplace and plugins
+        run: |
+          npx --yes @anthropic-ai/claude-code@2.1.271 plugin validate . --strict
+          node -e 'for (const p of require("./.claude-plugin/marketplace.json").plugins) console.log(p.source)' | while IFS= read -r dir; do
+            npx --yes @anthropic-ai/claude-code@2.1.271 plugin validate "$dir" --strict
+          done
+      - name: Scan for secrets
+        run: docker run --rm -v "$PWD:/repo:ro" ghcr.io/gitleaks/gitleaks:v8.30.0 git /repo --no-banner --redact
