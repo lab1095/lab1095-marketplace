@@ -28,7 +28,7 @@ jobs:
           fi
           bun commitlint --from "$BASE_SHA" --to "$HEAD_SHA" --verbose
       - run: bun run validate
-      - run: bun test
+      - run: bun run test
       - name: Validate Agent Plugins manifests
         run: |
           curl -fsSL https://agent-plugins.org/schemas/1.0.0/plugin.schema.json -o "$RUNNER_TEMP/plugin.schema.json"

@@ -30,4 +30,4 @@ Use Connect apps → + → From GitHub and paste the relevant plugin folder URL.
 
 ## Contributing
 
-Follow [AGENTS.md](AGENTS.md), use scoped conventional commits, update the relevant plugin changelog and version, and run `bun run validate` and `bun test`. See [RELEASING.md](RELEASING.md).
+Follow [AGENTS.md](AGENTS.md), use scoped conventional commits, update the relevant plugin changelog and version, and run `bun run validate` and `bun run test`. See [RELEASING.md](RELEASING.md).
