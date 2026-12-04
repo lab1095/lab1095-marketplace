@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "gmail": {
+      "type": "http",
+      "url": "https://gmail-mcp.lab1095.dev/mcp/v1"
+    },
+    "google-calendar": {
+      "type": "http",
+      "url": "https://calendar-mcp.lab1095.dev/mcp/v1"
+    },
+    "google-drive": {
+      "type": "http",
+      "url": "https://drive-mcp.lab1095.dev/mcp/v1"
+    },
+    "slack": {
+      "type": "http",
+      "url": "https://slack-mcp.lab1095.dev/mcp"
+    }
+  }
+}

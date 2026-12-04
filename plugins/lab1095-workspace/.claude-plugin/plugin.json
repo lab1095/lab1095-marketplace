@@ -1,0 +1,11 @@
+{
+  "name": "lab1095-workspace",
+  "version": "1.0.0",
+  "description": "Connect to LAB1095 email, calendar, Drive, and Slack through Rakazo.",
+  "author": {
+    "name": "LAB1095"
+  },
+  "repository": "https://github.com/lab1095/lab1095-marketplace",
+  "license": "Proprietary",
+  "mcpServers": "./.mcp.json"
+}
