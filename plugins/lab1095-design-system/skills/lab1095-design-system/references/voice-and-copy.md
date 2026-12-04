@@ -21,7 +21,7 @@ LAB1095 writes the way it delivers: **direct, mildly provocative, business-orien
 
 ### Signature headline pattern: `Observation → Contradiction → Invitation`
 
-Real approved examples of the brand:
+English translations of approved brand examples:
 - *"MIT said that AI fails in 95% of cases. But that is not quite right."*
 - *"Stop competing with AI. Start growing with it."*
 - *"The AI that goes viral is not the same as the one that generates results."*
@@ -61,7 +61,7 @@ Real approved examples of the brand:
 | Channel | Rule |
 |---|---|
 | **Slides, PDFs, Proposals, Reports, Docs, Web/App UI, Diagrams** | **Forbidden (0 emojis).** Use the official symbol, `SparkMark` or Lucide/Hugeicons geometric icons. |
-| **Social media captions (Instagram / LinkedIn)** | Allowed **with parsimony** only as a discrete list marker (`🔒`, `🚀`, `👇`, `✨`). Never within the main graphic art as an icon replacement. |
+| **Social media captions (Instagram / LinkedIn)** | Allowed **sparingly** only as a discreet list marker (`🔒`, `🚀`, `👇`, `✨`). Never within the main graphic art as an icon replacement. |
 | **Corporate emails** | Avoid in the body; only use in the subject if it is part of a specific engagement campaign. |
 
 ---
@@ -70,11 +70,11 @@ Real approved examples of the brand:
 
 | Element | Verbal pattern | Example |
 |---|---|---|
-| **Title (H1)** | CAPITAL CASE, 3–7 words, conclusive, 1 word with color highlighting | `CHOOSING A MODEL IS A **MEASURED** DECISION` |
+| **Title (H1)** | UPPERCASE, 3–7 words, conclusive, 1 word with color highlighting | `CHOOSING A MODEL IS A **MEASURED** DECISION` |
 | **Subtitle** | lower case, complement the title with "how" or context | `how we moved from scattered use to governed results` |
 | **Margin note** | ALL CAPS (Architects Daughter), short, side observation | `*NOT EXHAUSTIVE` · `*2026 DATA` |
-| **Primary CTA** | CAPITAL CASE, imperative verb + short direct object | `EXPLORE THE PROGRAM` · `START THE ASSESSMENT` |
-| **Lock-Slider label** | Short case sentence (1–3 words) | `Understand…` · `See the case study` · `Unlock` |
+| **Primary CTA** | UPPERCASE, imperative verb + short direct object | `EXPLORE THE PROGRAM` · `START THE ASSESSMENT` |
+| **Lock-Slider label** | Short sentence case (1–3 words) | `Understand…` · `See the case` · `Unlock` |
 | **Empty state (UI — extension)** | Direct, without exaggerated excuses, with a clear next step | Title: `NO PROJECTS YET` · Body: `Create your first project to track deliverables and metrics.` · CTA: `CREATE PROJECT` |
 | **Error message (UI — extension)** | Tells what failed + how to fix it, without crude jargon or blaming the user | `Could not save the configuration. Check the API URL and try again.` |
 | **Destructive confirmation (UI — extension)** | Explicit destructive verb in the button (never just "OK" or "Yes") | Cancel button (initial focus): `CANCEL` · Destructive button: `DELETE REPORT` |

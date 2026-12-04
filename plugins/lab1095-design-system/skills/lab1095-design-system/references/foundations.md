@@ -87,7 +87,7 @@ Choose **exactly one** convention per element (never mix upper and lower case ra
 | **Eyebrow / Label / Footer** | Avenir Bold (700), tracking `0.12em` | **UPPERCASE** | `STEP 01 · CONTEXT` |
 | **Titles (H1 / H2)** | Avenir Bold (700) or Heavy (800) | **UPPERCASE** (always prioritize) | `BUT DOES NOT DO IT THE SAME WAY` |
 | **Subtitles** | Avenir Thin (200) or Light/Regular | **lowercase** (prioritize) | `how we accelerate your journey` |
-| **Body, lists and tables** | Avenir Regular (400) + Bold/Heavy for emphasis | **normal sentence case** (sentence case) | `Each team delivers a real project.` |
+| **Body, lists and tables** | Avenir Regular (400) + Bold/Heavy for emphasis | **sentence case** | `Each team delivers a real project.` |
 | **Handwritten notes** | Architects Daughter (400) | **ALWAYS ALL CAPS** | `*NOT EXHAUSTIVE` |
 | **Buttons / CTAs / Tags** | Avenir Bold (700) | **UPPERCASE** (except button `ghost`) | `EXPLORE THE PROGRAM` |
 

@@ -26,7 +26,7 @@ How to apply LAB1095's visual identity to any corporate delivery — maintaining
 - **Executive cover:**
   - Range `--grad-brand` from `5–6 pt` at the top of the page.
   - **Dark** version (background `#0B0B22` / `#282758` + `logo-white.png` — ideal for digital PDF) or **economical version for printing** (background `#FFFFFF` + stripe `--grad-brand` + `logo-color.png` + navy structural block `#282758`).
-  - Title in `Avenir Bold` `28–36 pt` ALL CAPS (1 word in `#14ABDD` in dark or `#2D4B9B` in light), subtitle in `Avenir Thin/Regular`, metadata in discrete table (client, date, version, responsible).
+  - Title in `Avenir Bold` `28–36 pt` ALL CAPS (1 word in `#14ABDD` in dark or `#2D4B9B` in light), subtitle in `Avenir Thin/Regular`, metadata in discreet table (client, date, version, responsible).
 - **Internal pages:**
   - Background `#FFFFFF`, body `10–11 pt` (`lh 1.45`) in `#333333` / `#4B4B57`, H1 titles `18–20 pt` `#282758` CAPITAL, H2 `13–15 pt` `#2D4B9B` ALL CAPS.
   - **Running header:** `LAB1095 · <DOCUMENT TITLE>` (`8 pt` ALL CAPS `#8A8A95`) + rule `0.5 pt` `#E8E8EE`.
@@ -72,7 +72,7 @@ How to apply LAB1095's visual identity to any corporate delivery — maintaining
   - **Top right:** `logo-white.png` (respecting clear space).
   - **Headline:** `Avenir Bold/Heavy` large (`64–84 px`), ALL CAPS, **exactly 1 word in `#14ABDD`**.
   - **Base (required on social cards):** **Lock-Slider** anchored in the bottom margin (with `SparkMark` on the carousel cover and arrow `→` on the internal slides / final CTA) + discrete progress indicators.
-  - **Legend:** direct tone `observation → contradiction → invitation`; emojis as point markers only (`🔒 🚀 👇 ✨`).
+  - **Caption:** direct tone `observation → contradiction → invitation`; emojis as point markers only (`🔒 🚀 👇 ✨`).
 
 ---
 
@@ -80,7 +80,7 @@ How to apply LAB1095's visual identity to any corporate delivery — maintaining
 
 - **Maximum width:** `600 px`, centered, outer background `#F2F2F5`, email body `#FFFFFF`.
 - **Header:** top band `--grad-brand` (`4 px`, solid fallback `#2D4B9B` on old clients) + bar `#282758` with `logo-white.png` (or `#FFFFFF` with `logo-color.png`, width `120–140 px`).
-- **Secure typography for email clients:** `font-family: "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;` (do not depend on `@font-face` in Outlook desktop).
+- **Email-safe typography:** `font-family: "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;` (do not depend on `@font-face` in Outlook desktop).
 - **CTA button:** capsule `#2D4B9B` (or gradient with solid fallback `#2D4B9B`), text `#FFFFFF` `14 px` Bold CAPITAL, padding `14 × 28 px`, `border-radius: 999px`.
 - **Corporate Email Signature:** `symbol-color.png` (`36–44 px`), name at `#282758` Bold, title at `#4B4B57`, `lab1095.com.br` at `#2D4B9B`, tagline *Unlocking the Power of AI* at `#8A8A95`.
 

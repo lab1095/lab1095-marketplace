@@ -48,11 +48,11 @@ Complete positioning reference, brand assets, logo/symbol rules, co-branding, ph
 - Only the **isolated sparkle** (4-pointed star with two smaller stars) can be rendered in vector (`assets/brand/spark-mark.svg`).
 - For optimized web deliveries, derive proportional versions in transparent PNG (e.g. up to `1200 px` wide for lockups and `512 px` for symbols) while maintaining Retina sharpness without serving `5929 px` files unnecessarily.
 
-### Breathing area and minimum sizes
+### Clear space and minimum sizes
 
 | Parameter | Official Rule |
 |---|---|
-| **Breathing area (clear space)** | Minimum **0.5 × padlock height** on all four sides. |
+| **Clear space** | Minimum **0.5 × padlock height** on all four sides. |
 | **Minimum full lockup width** | **96 px** (digital) / **25 mm** (printed). |
 | **Minimum size of isolated symbol** | **24 px** in both dimensions (digital) / **8 mm** (printed). |
 | **Favicon exception** | Browser favicon (`32×32` / `16×16`) can use `symbol-color.png` centered on white square canvas; does not override the minimum rule of `24 px` in page content. |
@@ -104,10 +104,10 @@ Used as a CTA anchored in the base of social cards, carousels and prominent bann
 - **Approved photography:** cinematic, high contrast, **cold blue** temperature (strong visual concepts: data/probability, technology, brain/neon, human + robot, fluted glass, modern architecture).
 - **Legibility over photo:** always apply a black or deep navy scrim/gradient to the **bottom 40–60%** (or side of the text) before overlaying white typography.
 - **Prohibited:**
-  - Cliche stock photos (corporate handshakes, people pointing at generic screens).
+  - Generic stock photos (corporate handshakes, people pointing at generic screens).
   - Hand-drawn illustrations, childish cartoon/flat style or free generic bank vectors.
   - Repetitive textures, aged paper, noise/grain or background patterns.
-  - Cliche "AI-purple" (fuzzy/pastel purple washes covering the entire screen).
+  - Overused "AI-purple" (fuzzy/pastel purple washes covering the entire screen).
 
 ---
 

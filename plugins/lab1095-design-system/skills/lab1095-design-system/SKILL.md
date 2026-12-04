@@ -15,7 +15,7 @@ Portable skill in the open standard **Agent Skills**, independent of tool, edito
 
 ---
 
-Write all customer-facing marketing copy in Brazilian Portuguese.
+Write all customer-facing copy in Brazilian Portuguese.
 
 ## 1. Execution Flow (Always Follow in This Order)
 
@@ -75,7 +75,7 @@ Write all customer-facing marketing copy in Brazilian Portuguese.
 ### Tone of Voice
 - **Brazilian Portuguese**, direct, pragmatic, business-oriented — no "Silicon Valley" hype.
 - Speak like **"we"** to **"you" / "your company"**. **Never use "I".**
-- Headline pattern: **observation → contradiction → invitation**. Active imperative verbs (*Unlock, Stop, Start, Understand, Know, Speed ​​up*). Hard numbers as proof.
+- Headline pattern: **observation → contradiction → invitation**. Active imperative verbs (*Unlock, Stop, Start, Understand, Know, Accelerate*). Hard numbers as proof.
 - **No dash (`—`)** in slides and visual pieces (use commas, colons or two sentences).
 
 ---
@@ -111,7 +111,7 @@ lab1095-design-system/
 
 - **Never** invent colors outside the brand's 5 hexes, their tonal ramps and the 3 desaturated functional states.
 - **Never** color more than **one** word per title, nor use magenta (`#8D388D`) in titles.
-- **Never** apply a gradient covering the entire background of a slide, document page or app screen (branded gradient is only in the thin range of `4–6 px`, in `LockSlider`, in the `primary` button or controlled depth on a dark cover).
+- **Never** apply a gradient covering the entire background of a slide, document page or app screen (branded gradient is only in the thin stripe of `4–6 px`, in `LockSlider`, in the `primary` button or controlled depth on a dark cover).
 - **Never** redraw the padlock or LAB1095 logo in SVG/vector or change its colors/proportions.
 - **Never** use emojis as icons in slides, documents, proposals, reports, diagrams or UI (in social captions, only `🔒 🚀 👇 ✨` sparingly).
 - **Never** mix serif fonts, hand-drawn illustrations, repetitive textures, *grain*, glassmorphism, or cliche AI purple washes.

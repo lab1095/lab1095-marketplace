@@ -14,7 +14,7 @@ Framework-agnostic specifications (applicable to HTML/CSS, React, Vue, Svelte, P
 ### 1.2 `SparkMark` (4-Pointed Star)
 - Single vector element of the brand (`assets/brand/spark-mark.svg`, `viewBox="0 0 32 32"`).
 - Allowed colors: `#14ABDD` (standard), `#2D4B9B` (light), `#FFFFFF` (dark).
-- Optionally you can receive `--shadow-glow` in hero highlights (never in repeated lists).
+- Optionally apply `--shadow-glow` in hero highlights (never in repeated lists).
 
 ### 1.3 `LockSlider` (CTA Signature Bar / Carousel)
 - Stadium capsule (`radius: 999px`), proportional height (`64–110 px` on social `4:5`; `48–60 px` on web).
@@ -66,7 +66,7 @@ The components below are not included in the original social/slides kit; represe
 | **Table (Executive/data tables)** | Header in `eyebrow` ALL CAPS (`#5F6074` or `#282758` over `#F2F2F5`), lines of `44–48 px` separated by `1 px solid #E8E8EE`, without strong zebra; numbers in `tabular-nums` aligned to the right; horizontal scroll confined to the container (never on the page). |
 | **Alert / Callout** | Radius `14 px` (`--radius-md`), left sidebar of `4 px` in functional color (`#14ABDD` info, `#1E8E6A` success, `#C28A1B` attention, `#C0492F` error) + corresponding soft tonal background (`5%–10%`). |
 | **Dialog / Modal** | Radius `22 px` (`--radius-lg`), `--shadow-pop`, background `#FFFFFF`, header in `Avenir Bold` UPPER CASE; in destructive confirmations, initial focus on the `CANCEL` button and explicit verb in the destructive action. |
-| **CodeBlock / ArtifactWindow** | Radius `14 px`, `JetBrains Mono` (`11–13 px`, without ligatures that hide characters), top bar with file name/source + status tag; semantic highlights with `#1E8E6A` (right), `#C0492F` (error), `#2D4B9B` (mark) and `#8A8A95` (comment). |
+| **CodeBlock / ArtifactWindow** | Radius `14 px`, `JetBrains Mono` (`11–13 px`, without ligatures that hide characters), top bar with file name/source + status tag; semantic highlights with `#1E8E6A` (correct), `#C0492F` (error), `#2D4B9B` (mark) and `#8A8A95` (comment). |
 | **Synthesis Sentence (`.sintese`)** | Page/slide closure: left vertical bar `4 px` in `#14ABDD`, text in `#282758` (light) or `#FFFFFF` (dark), 1 conclusive line. |
 | **Navigation / Header (Web)** | Maximum container `1200 px`, surface `#FFFFFF` with bottom border `#E8E8EE` (or `#0B0B22` / `#282758` in dark institutional header), `BrandMark` on the left respecting clear space. |
 
@@ -98,12 +98,12 @@ Every chart (bars, lines, donut, funnel, before/after comparisons, KPIs) must co
 ### 4.1 Principles
 1. **Movement explains, does not decorate:** animate only what communicates state, transition, flow or cause-effect.
 2. **No excessive bounce in UI:** use `--ease-out` (`cubic-bezier(0.22, 0.61, 0.36, 1)`).
-3. **Ends stopped:** explanatory diagrams run 1 time and stop in a readable final state (critical for PDF export and reading).
+3. **Finish at rest:** explanatory diagrams run 1 time and stop in a readable final state (critical for PDF export and reading).
 
 ### 4.2 Time tokens
 - **Interface (Web/App):** hover `180ms` · state change `260ms` · block entrance `480ms` (fade + `translateY(8–12px)`, no scale pop) · subtle sparkle pulse in hero `3s ease-in-out` (`scale 0.92 → 1.08`).
 - **Animated explanatory diagrams (Slides/Web):** `instant 150ms` · `quick 300ms` · `base 500–600ms` · `move 1100ms` · `journey 2400ms` · total duration of the scene `6–9 s` in hard cut between slides (without crossfade between slides).
 
 ### 4.3 Performance and accessibility
-- Animate only `transform`, `opacity` and `stroke-dashoffset`. **Forbidden** animate `box-shadow` or SVG filters (`blur`, `feDropShadow`) on a large scale.
+- Animate only `transform`, `opacity` and `stroke-dashoffset`. **Do not** animate `box-shadow` or SVG filters (`blur`, `feDropShadow`) on a large scale.
 - In static export (PDF/print/thumbnails) and under `prefers-reduced-motion: reduce`, directly render the **complete final state**.
