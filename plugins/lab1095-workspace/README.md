@@ -14,6 +14,8 @@ The plugin connects four servers:
 1. If you previously added any of these servers manually by URL, delete those connections first to avoid duplicates.
 2. Choose **Connect apps → + → From GitHub**.
 3. Paste `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-workspace`.
-4. Choose **Connect** and sign in on each server.
+4. Choose **Connect**, then **Sign in** on each of the four servers (Google three times, then Slack).
+5. The servers start with no bots. Open **+ → Manage MCP servers** and change each `lab1095-workspace` server from **No bots** to **All bots**. (Or press **Use in this bot** on each server to enable it for the current bot only.)
+6. Test it: ask your bot for your unread email count, your next meeting, and three Slack channel names.
 
 Do not choose **Install for organization**: it shares one login.
