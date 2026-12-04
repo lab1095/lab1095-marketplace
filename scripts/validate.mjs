@@ -61,11 +61,64 @@ function checkMcp(dir, report) {
   }
 }
 
+function skillFiles(dir, report) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const path = join(dir, entry.name);
+    if (entry.isSymbolicLink()) {
+      report(path, 'skill links and submodules are not supported');
+      return [];
+    }
+    if (entry.isDirectory()) return skillFiles(path, report);
+    if (!entry.isFile()) {
+      report(path, 'unsupported skill entry');
+      return [];
+    }
+    return [path];
+  });
+}
+
+function checkSkillLimits(dir, report) {
+  const skillsDir = join(dir, 'skills');
+  if (!existsSync(skillsDir)) return;
+  for (const entry of readdirSync(skillsDir, { withFileTypes: true })) {
+    const skillDir = join(skillsDir, entry.name);
+    if (!entry.isDirectory()) {
+      report(skillDir, 'skill must be a directory');
+      continue;
+    }
+    const allFiles = skillFiles(skillDir, report);
+    const companions = allFiles.filter(file => file !== join(skillDir, 'SKILL.md'));
+    if (!allFiles.includes(join(skillDir, 'SKILL.md'))) report(skillDir, 'skill document missing');
+    if (companions.length > 40) report(skillDir, 'more than 40 skill companions');
+    let bytes = 0;
+    for (const file of companions) {
+      if (!companionExtensions.test(file)) report(file, 'skill companion must be a text file');
+      const size = statSync(file).size;
+      if (size > 100000) report(file, 'file exceeds 100000 bytes');
+      bytes += size;
+    }
+    if (bytes > 400000) report(skillDir, 'skill companions exceed 400000 bytes');
+  }
+}
+
+function isFetchedComponent(path) {
+  if (['plugin.json', '.cursor-plugin/plugin.json', '.grok-plugin/plugin.json', 'mcp.json', '.mcp.json'].includes(path)) return true;
+  if (/^skills\/[^/]+\/SKILL\.md$/.test(path)) return true;
+  if (/^skills\/[^/]+\/.+/.test(path) && companionExtensions.test(path)) return true;
+  return /^agents\/[^/]+\.md$/.test(path) || /^commands\/[^/_][^/]*\.md$/.test(path);
+}
+
+function pluginFiles(dir) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) return pluginFiles(path);
+    return entry.isFile() ? [path] : [];
+  });
+}
+
 function checkFetchLimits(dir, report) {
-  const fetched = [
-    ...files(join(dir, 'skills')).filter(path => companionExtensions.test(path)),
-    ...['plugin.json', 'mcp.json'].map(path => join(dir, path)).filter(existsSync),
-  ];
+  const fetched = pluginFiles(dir).filter(file => isFetchedComponent(relative(dir, file)));
   if (fetched.length > 200) report(dir, 'more than 200 fetched files');
   let total = 0;
   for (const file of fetched) {
@@ -103,6 +156,7 @@ function checkPlugin(dir, name, marketplaces, report) {
     }
   }
   checkMcp(dir, report);
+  checkSkillLimits(dir, report);
   checkFetchLimits(dir, report);
 }
 
