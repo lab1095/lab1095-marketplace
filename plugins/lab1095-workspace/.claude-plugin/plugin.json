@@ -7,5 +7,6 @@
   },
   "repository": "https://github.com/lab1095/lab1095-marketplace",
   "license": "Proprietary",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "icon": "./icon.png"
 }
