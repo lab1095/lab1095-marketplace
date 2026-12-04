@@ -38,7 +38,7 @@ claude plugin install lab1095-design-system@lab1095-marketplace --scope project
 Instale o plugin diretamente do GitHub:
 
 ```bash
-agy plugin install https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-design-system
+agy plugin install https://github.com/lab1095/lab1095-marketplace/plugins/lab1095-design-system
 ```
 
 Ou, para carregar automaticamente todos os plugins do repositório via clone local (efeito marketplace com `git pull`), adicione em `~/.gemini/config/plugins.json`:

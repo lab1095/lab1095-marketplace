@@ -25,7 +25,7 @@ claude plugin install lab1095-design-system@lab1095-marketplace
 Instale direto do GitHub:
 
 ```bash
-agy plugin install https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-design-system
+agy plugin install https://github.com/lab1095/lab1095-marketplace/plugins/lab1095-design-system
 ```
 
 Depois de instalado, use o comando `/lab1095-design-system` no chat ou peça qualquer material visual da LAB1095 para ativação automática.
