@@ -1,5 +1,7 @@
 # Brand Identity · LAB1095
 
+
+Asset and token paths in this reference are relative to the plugin root.
 Complete positioning reference, brand assets, logo/symbol rules, co-branding, photographic direction, signature elements and iconography.
 
 ---

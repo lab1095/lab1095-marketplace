@@ -17,6 +17,10 @@ Portable skill in the open standard **Agent Skills**, independent of tool, edito
 
 Write all customer-facing copy in Brazilian Portuguese.
 
+The `assets/`, `tokens/`, and `scripts/` directories live at the plugin root, two folders above this SKILL.md. Claude Code users may also use `${CLAUDE_PLUGIN_ROOT}`. Paths to these directories below are relative to the plugin root.
+
+When those directories are unavailable (Rakazo installs only the skill text), use the color and typography values in the references and ask the user for the official logo PNGs; never redraw them.
+
 ## 1. Execution Flow (Always Follow in This Order)
 
 1. **Identify the channel and objective** (if the user did not provide information, ask before producing):
@@ -28,14 +32,14 @@ Write all customer-facing copy in Brazilian Portuguese.
    - For texts, titles and CTAs: `references/voice-and-copy.md`
    - For UI, graphics or animations: `references/components-and-motion.md`
    - For specific delivery layout: `references/surfaces-and-channels.md`
-3. **Load the skill's official tokens and assets:**
+3. **Load the plugin's official tokens and assets when available:**
    - **Web / HTML / Slidev / PDF via HTML:** import `tokens/fonts.css`, `tokens/tokens.css` and `tokens/base.css` (or `tokens/tailwind-v4.css` in Tailwind v4).
    - **Other ecosystems (PPTX, Figma, Python/ReportLab, Typst, Mobile, Style Dictionary):** consume `tokens/lab1095.tokens.json` (W3C DTCG open standard).
    - **Logos and fonts:** copy from `assets/brand/` and `assets/fonts/` to the output project; **never** use absolute machine paths or redraw the logo in SVG.
 4. **Audit the result before delivering:**
    - Run the checklist in Section 5 and, for textual/code/HTML/SVG files, run:
      ```bash
-     node scripts/audit-brand.mjs <path-to-material>
+     node <plugin-root>/scripts/audit-brand.mjs <path-to-material>
      ```
 
 ---
@@ -83,26 +87,19 @@ Write all customer-facing copy in Brazilian Portuguese.
 ## 3. Skill File Map
 
 ```text
-lab1095-design-system/
-├── SKILL.md                             ← This entry guide
-├── README.md                            ← Multi-agent installation guide (zero lock-in)
-├── assets/
-│   ├── brand/                           ← 6 official PNGs (logo/symbol) + spark-mark.svg
-│   └── fonts/                           ← DM Sans, Architects Daughter (OFL)
-├── tokens/
-│   ├── lab1095.tokens.json              ← Design Tokens W3C DTCG (universal: Figma, PPTX, Python, Mobile, Web)
-│   ├── tokens.css                       ← CSS Custom Properties (light + dark)
-│   ├── fonts.css                        ← @font-face declarations
-│   ├── base.css                         ← Semantic classes and pure CSS primitives
-│   └── tailwind-v4.css                  ← Optional @theme preset for Tailwind CSS v4
-├── references/
-│   ├── brand-identity.md                ← Company, assets, clear space, co-branding, Lock-Slider, photos, icons
-│   ├── foundations.md                   ← Palette (HEX/RGB/HSL/OKLCH/CMYK), typography, scale, shadows, WCAG
-│   ├── voice-and-copy.md                ← Voice, headlines, vocabulary, microcopy and examples
-│   ├── components-and-motion.md         ← Canonical components, product extensions, data visualization and motion
-│   └── surfaces-and-channels.md         ← Playbooks: slides, PDFs/proposals, one-pagers, web, social, email, diagrams
-└── scripts/
-    └── audit-brand.mjs                  ← Zero-dependency CLI auditor (colors, fonts, emojis, em dashes)
+lab1095-design-system/                   ← Plugin root
+├── assets/                             ← Official brand assets and OFL fonts
+├── tokens/                             ← JSON, CSS, and Tailwind design tokens
+├── scripts/audit-brand.mjs             ← Zero-dependency brand auditor
+└── skills/lab1095-design-system/
+    ├── SKILL.md                        ← This entry guide
+    ├── README.md                       ← Installation guide
+    └── references/
+        ├── brand-identity.md           ← Brand assets and visual identity
+        ├── foundations.md              ← Palette, typography, and accessibility
+        ├── voice-and-copy.md           ← Voice and examples
+        ├── components-and-motion.md    ← Components, data visualization, motion
+        └── surfaces-and-channels.md    ← Channel playbooks
 ```
 
 ---
@@ -129,4 +126,4 @@ lab1095-design-system/
 - [ ] **Channel:** follows the corresponding playbook in `references/surfaces-and-channels.md` (e.g.: Lock-Slider in social; margins/page breaks in PDF; `44 px` targets and focus in web; header/footer in slides).
 - [ ] **Voice:** PT-BR direct, `"we"` → `"you"`, never `"I"`, zero emojis outside of social captions, sources cited in the data.
 - [ ] **Contrast and accessibility:** WCAG AA (`≥ 4.5:1` normal text), `prefers-reduced-motion` respected on animated screens.
-- [ ] **Automatic audit (when applicable):** `node scripts/audit-brand.mjs <target>` returns `PASS`.
+- [ ] **Automatic audit (when applicable):** `node <plugin-root>/scripts/audit-brand.mjs <target>` returns `PASS`.

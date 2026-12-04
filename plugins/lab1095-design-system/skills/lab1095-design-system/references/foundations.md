@@ -75,6 +75,7 @@ Deliberately desaturated so as not to clash with the brand's palette (never use 
 | **Logo** | **DM Sans** | Regular (400) for `LAB`, Medium (500) for `1095` | **Exclusively** in logo lockup (or as a free web fallback) | Avenir Next LT Pro, Arial |
 | **Notes** | **Architects Daughter** | Regular (400) | Handwritten margin/commentary notes in small doses | Bradley Hand, cursive |
 | **Code (technical extension)** | **JetBrains Mono** | Regular (400), Medium (500) | Only code, CLI, JSON and terminal windows in technical materials | Fira Code, monospace |
+- **Font stack:** `"Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", Arial, sans-serif`. Avenir is used only when installed and licensed locally; DM Sans is bundled with the full plugin and Inter is an approved fallback.
 - **Font licensing:** Avenir Next LT Pro is licensed and is not distributed here. Use it when installed locally and licensed for the intended use. The shipped fallback is DM Sans; Inter is also approved.
 - **Prohibited:** serif fonts (Times, Georgia, Playfair, etc.) and decorative fonts outside the list above.
 

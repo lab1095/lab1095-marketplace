@@ -31,7 +31,7 @@ Use **Connect apps → + → From GitHub** and paste a plugin folder link:
 - Design system: `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-design-system`
 - Workspace: `https://github.com/lab1095/lab1095-marketplace/tree/main/plugins/lab1095-workspace`
 
-Rakazo installs text files only; it skips fonts, images, and scripts. For workspace connections choose **Connect**, then sign in to each server. See the [workspace instructions](plugins/lab1095-workspace/README.md). Workspace is Rakazo only for now because its relays accept only Rakazo's OAuth callback.
+Rakazo installs only the skill text. The design system assets, tokens, and scripts are available in Claude Code, Codex, and Antigravity but not in Rakazo. For workspace connections choose **Connect**, then sign in to each server. See the [workspace instructions](plugins/lab1095-workspace/README.md). Workspace is Rakazo only for now because its relays accept only Rakazo's OAuth callback.
 
 ## Contributing
 

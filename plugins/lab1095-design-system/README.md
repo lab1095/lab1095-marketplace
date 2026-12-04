@@ -1,6 +1,6 @@
 # LAB1095 Design System
 
-The LAB1095 design system plugin packages the portable `lab1095-design-system` skill, design tokens, brand assets, and a visual compliance auditor. It supports Claude Code, Codex, Google Antigravity, Rakazo, and other Agent Skills-compatible tools.
+The LAB1095 design system plugin packages the portable `lab1095-design-system` skill, design tokens, brand assets, and a visual compliance auditor. The complete plugin supports Claude Code, Codex, and Google Antigravity. Rakazo installs the text-only skill and references; its assets, tokens, and audit script are not available there.
 
 ## Install
 
@@ -11,6 +11,8 @@ agy plugin install https://github.com/lab1095/lab1095-marketplace/plugins/lab109
 ```
 
 The skill can also be copied or linked into a compatible skills directory. See its [README](skills/lab1095-design-system/README.md).
+
+Assets, tokens, and scripts live at the plugin root, outside `skills/`.
 
 ## Contents
 

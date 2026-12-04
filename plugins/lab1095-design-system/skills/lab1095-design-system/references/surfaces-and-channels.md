@@ -1,5 +1,7 @@
 # Playbooks by Channel and Corporate Material · LAB1095
 
+
+Asset and token paths in this reference are relative to the plugin root.
 How to apply LAB1095's visual identity to any corporate delivery — maintaining brand unity without forcing the layout of one channel on another.
 
 ---

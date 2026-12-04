@@ -12,6 +12,7 @@ Public distribution repository for LAB1095 agent plugins.
 ## Standards
 
 - Put each plugin in `plugins/<name>` with Agent Plugins 1.0 manifests and Agent Skills under `skills/<name>/SKILL.md`.
+- Skill folders contain text files only; put assets, tokens, and scripts at the plugin root.
 - Keep each plugin's version consistent across its manifests and marketplace entries.
 - Keep Claude manifests compatible; place OpenAI metadata under `extensions.com.openai`.
 - Use Semantic Versioning per plugin and maintain a curated changelog.

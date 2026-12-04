@@ -1,5 +1,7 @@
 # Components, Data Visualization and Motion · LAB1095
 
+
+Asset and token paths in this reference are relative to the plugin root.
 Framework-agnostic specifications (applicable to HTML/CSS, React, Vue, Svelte, PowerPoint, Figma, PDF/WeasyPrint, Flutter, etc.). This guide explicitly distinguishes **canonical brand components** from **recommended extensions for enterprise products**.
 
 ---

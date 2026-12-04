@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Translated the skill, references, and docs to English.
 - Added Agent Plugins manifests and a Codex marketplace entry.
 - Added OpenAI interface metadata for the design system.
+- Moved assets, tokens, and scripts to the plugin root so Rakazo can import the text-only skill.
 
 ### Other stuff
 
