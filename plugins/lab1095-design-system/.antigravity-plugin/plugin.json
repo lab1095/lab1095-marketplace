@@ -1,0 +1,24 @@
+{
+  "name": "lab1095-design-system",
+  "displayName": "LAB1095 Design System",
+  "version": "1.0.0",
+  "description": "Design System completo da LAB1095 com tokens universais, ativos oficiais de marca, tom de voz, playbooks multi-canal e auditor CLI.",
+  "logo": "./icon.png",
+  "author": {
+    "name": "LAB1095",
+    "url": "https://lab1095.com.br"
+  },
+  "homepage": "https://lab1095.com.br",
+  "repository": "https://github.com/lab1095/lab1095-marketplace",
+  "license": "Proprietary",
+  "keywords": [
+    "lab1095",
+    "design-system",
+    "brand",
+    "visual-identity",
+    "slides",
+    "documents",
+    "ui",
+    "tokens"
+  ]
+}
