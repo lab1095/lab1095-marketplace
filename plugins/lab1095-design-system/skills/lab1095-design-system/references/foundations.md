@@ -77,7 +77,7 @@ Deliberadamente dessaturadas para não brigarem com a paleta da marca (nunca use
 | **Anotações** | **Architects Daughter** | Regular (400) | Notas manuscritas de margem/comentário em pequenas doses | Bradley Hand, cursive |
 | **Código (extensão técnica)** | **JetBrains Mono** | Regular (400), Medium (500) | Somente código, CLI, JSON e janelas de terminal em materiais técnicos | Fira Code, monospace |
 
-- **Aviso de licenciamento:** *Avenir Next LT Pro* é uma fonte licenciada da **Linotype** (arquivos OTF incluídos em `assets/fonts/`). Antes de distribuir web embeds públicos (landing pages, SaaS aberto, HTMLs públicos), confirme cobertura de licença ou utilize o fallback livre oficial (**DM Sans** ou **Inter**).
+- **Font licensing:** Avenir Next LT Pro is licensed and is not distributed here. Use it when installed locally and licensed for the intended use. The shipped fallback is DM Sans; Inter is also approved.
 - **Proibido:** fontes serifadas (Times, Georgia, Playfair etc.) e fontes decorativas fora da lista acima.
 
 ### 2.2 Convenção obrigatória de caixa (casing)

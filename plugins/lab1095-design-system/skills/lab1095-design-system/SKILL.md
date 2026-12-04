@@ -15,6 +15,8 @@ Skill portátil no padrão aberto **Agent Skills**, independente de ferramenta, 
 
 ---
 
+Write all customer-facing marketing copy in Brazilian Portuguese.
+
 ## 1. Fluxo de Execução (Siga Sempre Nesta Ordem)
 
 1. **Identifique o canal e o objetivo** (se o usuário não informou, pergunte antes de produzir):
@@ -53,7 +55,7 @@ Skill portátil no padrão aberto **Agent Skills**, independente de ferramenta, 
 | **Funcionais** | `--fn-success` / `warning` / `danger` | `#1E8E6A` / `#C28A1B` / `#C0492F` | Estados dessaturados (escuro: `#2BB689` / `#E5A93C` / `#E86A50`). Nunca usar vermelho para sucesso. |
 
 ### Tipografia e Caixa (Casing)
-- **Display e Corpo:** **Avenir Next LT Pro** (pesos `200`, `400`, `600`, `700`, `800`). *Atenção:* fonte licenciada da Linotype — confirme licença para web embed público ou use os fallbacks livres oficiais **DM Sans** ou **Inter**.
+- **Display and body:** Avenir Next LT Pro is the licensed brand font when installed locally and is not distributed here. Use the shipped DM Sans or approved Inter fallback.
 - **Logotipo:** **DM Sans** (`LAB` Regular 400 · `1095` Medium 500) — **exclusivo no lockup**.
 - **Anotações:** **Architects Daughter** — **SEMPRE CAIXA ALTA**, em doses mínimas.
 - **Código técnico (extensão):** **JetBrains Mono** — somente código/CLI/JSON.
@@ -87,7 +89,7 @@ lab1095-design-system/
 ├── README.md                            ← Guia de instalação multi-agente (zero lock-in)
 ├── assets/
 │   ├── brand/                           ← 6 PNGs oficiais (logo/symbol) + spark-mark.svg
-│   └── fonts/                           ← Avenir Next LT Pro, DM Sans, Architects Daughter
+│   └── fonts/                           ← DM Sans, Architects Daughter (OFL)
 ├── tokens/
 │   ├── lab1095.tokens.json              ← Design Tokens W3C DTCG (universal: Figma, PPTX, Python, Mobile, Web)
 │   ├── tokens.css                       ← CSS Custom Properties (light + dark)

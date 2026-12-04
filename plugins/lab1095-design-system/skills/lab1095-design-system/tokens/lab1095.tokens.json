@@ -3,7 +3,7 @@
   "meta": {
     "brand": "LAB1095",
     "tagline": "Desbloqueando o Poder da IA",
-    "movement": "#RRIA — Resultados Reais com Inteligência Artificial",
+    "movement": "#RRIA — Real Results with Artificial Intelligence",
     "version": "2.0.0",
     "format": "W3C DTCG (vendor-neutral)"
   },
@@ -132,12 +132,12 @@
   "typography": {
     "fontFamily": {
       "display": {
-        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", "Arial", "sans-serif"],
+        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", "Arial", "sans-serif"],
         "$type": "fontFamily",
         "$description": "Primary brand typeface (Linotype licensed). Free approved fallbacks: DM Sans, Inter."
       },
       "body": {
-        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", "Arial", "sans-serif"],
+        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", "Arial", "sans-serif"],
         "$type": "fontFamily"
       },
       "logo": {

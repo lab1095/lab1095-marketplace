@@ -67,26 +67,26 @@ async function auditFile(filePath, baseDir, options) {
   for (const m of content.matchAll(HEX_RE)) {
     const hex = m[0].toLowerCase();
     if (!ALLOWED_HEX.has(hex)) {
-      issues.push({ file: rel, line: lineOf(content, m.index), rule: "palette", detail: `Cor fora da paleta LAB1095: ${m[0]}` });
+      issues.push({ file: rel, line: lineOf(content, m.index), rule: "palette", detail: `Color outside the LAB1095 palette: ${m[0]}` });
     }
   }
 
   for (const m of content.matchAll(GENERIC_TW_COLOR_RE)) {
-    issues.push({ file: rel, line: lineOf(content, m.index), rule: "tailwind-color", detail: `Classe de cor genérica fora dos tokens LAB1095: ${m[0]}` });
+    issues.push({ file: rel, line: lineOf(content, m.index), rule: "tailwind-color", detail: `Generic color class outside LAB1095 tokens: ${m[0]}` });
   }
 
   for (const m of content.matchAll(PROHIBITED_SERIF_RE)) {
-    issues.push({ file: rel, line: lineOf(content, m.index), rule: "typography", detail: `Fonte serifada proibida pela marca: ${m[0]}` });
+    issues.push({ file: rel, line: lineOf(content, m.index), rule: "typography", detail: `Serif font prohibited by the brand: ${m[0]}` });
   }
 
   for (const m of content.matchAll(EMOJI_RE)) {
     if (options.allowSocialEmoji && SOCIAL_ALLOWED_EMOJI.has(m[0])) continue;
-    issues.push({ file: rel, line: lineOf(content, m.index), rule: "emoji", detail: `Emoji encontrado em material corporativo/UI: ${m[0]}` });
+    issues.push({ file: rel, line: lineOf(content, m.index), rule: "emoji", detail: `Emoji found in corporate material or UI: ${m[0]}` });
   }
 
   if (options.strictDash) {
     for (const m of content.matchAll(/—/g)) {
-      issues.push({ file: rel, line: lineOf(content, m.index), rule: "dash", detail: "Travessão (—) encontrado; use vírgula, dois-pontos ou duas frases" });
+      issues.push({ file: rel, line: lineOf(content, m.index), rule: "dash", detail: "Em dash found; use a comma, colon, or two sentences" });
     }
   }
 
@@ -97,7 +97,7 @@ async function main() {
   const args = process.argv.slice(2);
   const target = args.find((a) => !a.startsWith("--"));
   if (!target) {
-    console.error("Uso: node scripts/audit-brand.mjs <arquivo-ou-pasta> [--allow-social-emoji] [--strict-dash]");
+    console.error("Usage: node scripts/audit-brand.mjs <file-or-directory> [--allow-social-emoji] [--strict-dash]");
     process.exit(2);
   }
   const options = {
@@ -112,14 +112,14 @@ async function main() {
   }
 
   if (allIssues.length > 0) {
-    console.error(`LAB1095 Brand Audit: ${allIssues.length} ocorrência(s) em ${files.length} arquivo(s):\n`);
+    console.error(`LAB1095 Brand Audit: ${allIssues.length} issue(s) in ${files.length} file(s):\n`);
     for (const i of allIssues) {
       console.error(`  [${i.rule}] ${i.file}:${i.line} -> ${i.detail}`);
     }
     process.exit(1);
   }
 
-  console.log(`LAB1095 Brand Audit: PASS (0 ocorrências em ${files.length} arquivo(s)).`);
+  console.log(`LAB1095 Brand Audit: PASS (0 issues in ${files.length} file(s)).`);
 }
 
 main().catch((err) => {

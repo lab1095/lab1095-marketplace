@@ -47,8 +47,8 @@
   --color-lab-danger-dark:  #E86A50;
 
   /* Fonts */
-  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
-  --font-sans:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-sans:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-logo:    "DM Sans", "Avenir Next LT Pro", Arial, sans-serif;
   --font-note:    "Architects Daughter", "Bradley Hand", cursive;
   --font-mono:    "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;

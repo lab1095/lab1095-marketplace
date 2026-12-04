@@ -10,7 +10,6 @@ This file follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/)
 
 ### Other stuff
 
-- Translate brand guidance into English while retaining the Brazilian Portuguese output rule.
 - Remove licensed Avenir font files and include licenses for the open fonts.
 
 ## [1.0.0] - 2026-12-04

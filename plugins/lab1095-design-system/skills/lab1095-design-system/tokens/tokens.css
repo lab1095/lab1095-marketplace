@@ -78,8 +78,8 @@
   --grad-spark: radial-gradient(circle at 50% 50%, #7BD4ED 0%, #14ABDD 35%, #2D4B9B 70%, transparent 100%);
 
   /* -------- Typography Families -------- */
-  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
-  --font-body:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-body:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-logo:    "DM Sans", "Avenir Next LT Pro", Arial, sans-serif;
   --font-note:    "Architects Daughter", "Bradley Hand", cursive;
   --font-mono:    "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
