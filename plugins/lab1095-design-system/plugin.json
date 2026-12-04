@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lab1095-design-system",
+  "version": "1.1.0",
+  "description": "LAB1095 brand identity, design tokens, visual assets, voice, and channel guidance.",
+  "author": {
+    "name": "LAB1095",
+    "url": "https://lab1095.com.br"
+  },
+  "repository": "https://github.com/lab1095/lab1095-marketplace",
+  "license": "Proprietary"
+}

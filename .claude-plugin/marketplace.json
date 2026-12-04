@@ -1,19 +1,15 @@
 {
   "name": "lab1095-marketplace",
   "owner": {
-    "name": "LAB1095",
-    "email": "contato@lab1095.com.br"
+    "name": "LAB1095"
   },
-  "metadata": {
-    "description": "Marketplace privado interno da LAB1095 para distribuicao de plugins, skills e conectores corporativos.",
-    "version": "1.0.0"
-  },
+  "description": "LAB1095 plugins for AI agents.",
   "plugins": [
     {
       "name": "lab1095-design-system",
       "source": "./plugins/lab1095-design-system",
-      "description": "Design System completo da LAB1095 (identidade visual, tokens W3C/CSS/Tailwind, ativos oficiais, tom de voz, playbooks multi-canal e auditoria de marca).",
-      "version": "1.0.0",
+      "description": "LAB1095 brand identity, design tokens, visual assets, voice, and channel guidance.",
+      "version": "1.1.0",
       "category": "design"
     }
   ]

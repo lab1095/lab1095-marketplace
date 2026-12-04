@@ -1,0 +1,21 @@
+{
+  "name": "lab1095-marketplace",
+  "interface": {
+    "displayName": "LAB1095 Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "lab1095-design-system",
+      "version": "1.1.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lab1095-design-system"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

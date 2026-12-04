@@ -1,8 +1,8 @@
 {
   "name": "lab1095-design-system",
   "displayName": "LAB1095 Design System",
-  "version": "1.0.0",
-  "description": "Design System completo da LAB1095 com tokens universais, ativos oficiais de marca, tom de voz, playbooks multi-canal e auditor CLI.",
+  "version": "1.1.0",
+  "description": "LAB1095 brand identity, design tokens, visual assets, voice, and channel guidance.",
   "logo": "./icon.png",
   "author": {
     "name": "LAB1095",

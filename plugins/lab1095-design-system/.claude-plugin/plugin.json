@@ -1,8 +1,8 @@
 {
   "name": "lab1095-design-system",
   "displayName": "LAB1095 Design System",
-  "version": "1.0.0",
-  "description": "Design System completo da LAB1095 para qualquer material visual corporativo: identidade visual, tokens universais (W3C JSON, CSS, Tailwind v4), ativos oficiais, tom de voz, componentes, dataviz, movimento, playbooks por canal e auditor CLI.",
+  "version": "1.1.0",
+  "description": "LAB1095 brand identity, design tokens, visual assets, voice, and channel guidance.",
   "author": {
     "name": "LAB1095",
     "url": "https://lab1095.com.br"

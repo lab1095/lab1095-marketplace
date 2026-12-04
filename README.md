@@ -1,90 +1,33 @@
 # LAB1095 Marketplace
 
-> **Resultados Reais com Inteligência Artificial.** Movimento **#RRIA**.
+Public distribution repository for LAB1095 agent plugins. Content is proprietary; see [LICENSE](LICENSE).
 
-Repositório privado oficial da **LAB1095** para distribuição versionada de plugins multi-agente (Claude Code, Google Antigravity e padrão aberto Agent Skills).
+| Plugin | Version | Purpose |
+| --- | --- | --- |
+| [LAB1095 Design System](plugins/lab1095-design-system/) | 1.1.0 | Brand identity, tokens, assets, and guidance. |
+| [LAB1095 Workspace](plugins/lab1095-workspace/) | 1.0.0 | Gmail, Calendar, Drive, and Slack. Rakazo only for now. |
 
-## Plugins disponíveis
+## Install
 
-| Plugin | Versão | Descrição |
-|---|---|---|
-| [`lab1095-design-system`](./plugins/lab1095-design-system/) | `1.0.0` | Design System completo da LAB1095 para qualquer material visual corporativo (identidade, tokens W3C/CSS/Tailwind, ativos oficiais, tom de voz, playbooks multi-canal e auditor CLI). |
+### Claude Code
 
-## Como instalar
-
-### Claude Code / Claude Desktop
-
-```bash
+```sh
 claude plugin marketplace add lab1095/lab1095-marketplace
 claude plugin install lab1095-design-system@lab1095-marketplace
 ```
 
-Ou dentro de uma sessão do Claude Code:
+### Codex
 
-```text
-/plugin marketplace add lab1095/lab1095-marketplace
-/plugin install lab1095-design-system --marketplace lab1095/lab1095-marketplace
-```
+Add the repository as a plugin marketplace in Codex and choose `lab1095-design-system`. The marketplace manifest is at `.agents/plugins/marketplace.json`.
 
-Para instalar no escopo de um repositório específico da equipe (compartilhando em `.claude/settings.json`):
+### Google Antigravity
 
-```bash
-claude plugin marketplace add lab1095/lab1095-marketplace --scope project
-claude plugin install lab1095-design-system@lab1095-marketplace --scope project
-```
+Add the design system using `https://github.com/lab1095/lab1095-marketplace/plugins/lab1095-design-system` as the GitHub plugin URL.
 
-### Google Antigravity (`agy`)
+### Rakazo
 
-Instale o plugin diretamente do GitHub:
+Use Connect apps → + → From GitHub and paste the relevant plugin folder URL. For workspace connections choose **Connect**, then sign in to each server. See the [workspace instructions](plugins/lab1095-workspace/README.md). Workspace is Rakazo only for now because its relays accept only Rakazo's OAuth callback.
 
-```bash
-agy plugin install https://github.com/lab1095/lab1095-marketplace/plugins/lab1095-design-system
-```
+## Contributing
 
-Ou, para carregar automaticamente todos os plugins do repositório via clone local (efeito marketplace com `git pull`), adicione em `~/.gemini/config/plugins.json`:
-
-```json
-{
-  "entries": [
-    { "path": "/caminho/para/lab1095-marketplace/plugins" }
-  ]
-}
-```
-
-### Outros agentes (Codex, Cursor, Gemini CLI — sem vendor lock-in)
-
-Cada plugin expõe suas skills no padrão aberto **Agent Skills** sob `plugins/<plugin>/skills/<skill>/`. Após clonar o repositório, crie um symlink ou copie a pasta da skill:
-
-```bash
-ln -s "$(pwd)/plugins/lab1095-design-system/skills/lab1095-design-system" ~/.agents/skills/lab1095-design-system
-```
-
-## Estrutura do repositório
-
-```text
-lab1095-marketplace/
-├── .claude-plugin/
-│   └── marketplace.json                # Catálogo oficial da LAB1095
-├── plugins/
-│   └── lab1095-design-system/          # Plugin isolado, versionado e multi-provider
-│       ├── .claude-plugin/plugin.json  # Manifesto Claude Code / Desktop
-│       ├── .antigravity-plugin/plugin.json # Manifesto Google Antigravity
-│       ├── icon.png                    # Ícone oficial 512x512 derivado de symbol-color.png
-│       ├── LICENSE
-│       ├── README.md
-│       └── skills/
-│           └── lab1095-design-system/
-├── LICENSE
-└── README.md
-```
-
-## Como adicionar um novo plugin
-
-1. Crie uma nova pasta isolada em `plugins/lab1095-<capacidade>/` com `.claude-plugin/plugin.json`, `.antigravity-plugin/plugin.json`, `icon.png`, `README.md`, `LICENSE` e os componentes (`skills/`, `.mcp.json` / `mcp_config.json`, etc.).
-2. Registre a entrada correspondente em `.claude-plugin/marketplace.json` com `"source": "./plugins/lab1095-<capacidade>"`.
-3. Valide catálogo e plugin antes de abrir PR:
-   ```bash
-   claude plugin validate . --strict
-   claude plugin validate ./plugins/lab1095-<capacidade> --profile directory --strict
-   agy plugin validate ./plugins/lab1095-<capacidade>
-   ```
+Follow [AGENTS.md](AGENTS.md), use scoped conventional commits, update the relevant plugin changelog and version, and run `bun run validate` and `bun test`. See [RELEASING.md](RELEASING.md).
