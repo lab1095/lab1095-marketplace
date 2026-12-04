@@ -5,4 +5,9 @@ description: Use LAB1095 workspace tools for email, calendars, Drive files, and 
 
 # LAB1095 Workspace
 
-Use Gmail for email, Google Calendar for events and availability, Google Drive for files, and Slack for team conversations. Ask the user before sending, deleting, or changing anything.
+- Use Gmail to find, read, and draft email.
+- Use Google Calendar to check availability and inspect events.
+- Use Google Drive to find and read files.
+- Use Slack to find team conversations and messages.
+
+Always ask the user before sending, deleting, or changing anything. Never forward email content to other people without asking first.
