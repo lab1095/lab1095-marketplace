@@ -1,109 +1,109 @@
-# Componentes, Visualização de Dados e Movimento · LAB1095
+# Components, Data Visualization and Motion · LAB1095
 
-Especificações agnósticas de framework (aplicáveis em HTML/CSS, React, Vue, Svelte, PowerPoint, Figma, PDF/WeasyPrint, Flutter etc.). Este guia distingue explicitamente **componentes canônicos da marca** de **extensões recomendadas para produtos corporativos**.
+Framework-agnostic specifications (applicable to HTML/CSS, React, Vue, Svelte, PowerPoint, Figma, PDF/WeasyPrint, Flutter, etc.). This guide explicitly distinguishes **canonical brand components** from **recommended extensions for enterprise products**.
 
 ---
 
-## 1. Componentes Canônicos da Marca
+## 1. Canonical Brand Components
 
-### 1.1 `BrandMark` (Logotipo / Símbolo)
-- **Renderização obrigatória:** sempre imagem PNG oficial (`assets/brand/logo-*.png` ou `symbol-*.png`), preservando `aspect-ratio` (`height` definido, `width: auto`). Nunca redesenhar em SVG.
-- **Variantes:** `kind: logo | symbol` × `tone: color | white` (ou `*-bg` em fundos incertos).
-- **Mínimos:** `logo` ≥ `96 px` largura · `symbol` ≥ `24 px` largura/altura · clear space `0,5 ×` altura do cadeado.
+### 1.1 `BrandMark` (Logo / Symbol)
+- **Render required:** always official PNG image (`assets/brand/logo-*.png` or `symbol-*.png`), preserving `aspect-ratio` (`height` defined, `width: auto`). Never redraw in SVG.
+- **Variants:** `kind: logo | symbol` × `tone: color | white` (or `*-bg` in uncertain backgrounds).
+- **Minimum:** `logo` ≥ `96 px` width · `symbol` ≥ `24 px` width/height · clear space `0.5 ×` padlock height.
 
-### 1.2 `SparkMark` (Estrela de 4 Pontas)
-- Único elemento vetorial da marca (`assets/brand/spark-mark.svg`, `viewBox="0 0 32 32"`).
-- Cores permitidas: `#14ABDD` (padrão), `#2D4B9B` (claro), `#FFFFFF` (escuro).
-- Opcionalmente pode receber `--shadow-glow` em destaques hero (nunca em listas repetidas).
+### 1.2 `SparkMark` (4-Pointed Star)
+- Single vector element of the brand (`assets/brand/spark-mark.svg`, `viewBox="0 0 32 32"`).
+- Allowed colors: `#14ABDD` (standard), `#2D4B9B` (light), `#FFFFFF` (dark).
+- Optionally you can receive `--shadow-glow` in hero highlights (never in repeated lists).
 
-### 1.3 `LockSlider` (Barra Assinatura de CTA / Carrossel)
-- Cápsula stadium (`radius: 999px`), altura proporcional (`64–110 px` em social `4:5`; `48–60 px` em web).
-- Borda `1 px solid rgba(255,255,255,0.22)` (escuro) ou `rgba(40,39,88,0.16)` (claro).
-- Faixa esquerda (~38% da largura) com `--grad-lock` (`#14ABDD → #2D4B9B → #44378D → transparente`).
-- Cadeado branco posicionado sobre o lado esquerdo (em web/app de produção, usar `symbol-white.png` oficial); rótulo opcional em `Avenir Regular` ao centro-esquerda; seta fina (`variant: cta`) ou `SparkMark` (`variant: spark`) ancorado à direita.
+### 1.3 `LockSlider` (CTA Signature Bar / Carousel)
+- Stadium capsule (`radius: 999px`), proportional height (`64–110 px` on social `4:5`; `48–60 px` on web).
+- Border `1 px solid rgba(255,255,255,0.22)` (dark) or `rgba(40,39,88,0.16)` (light).
+- Left lane (~38% of width) with `--grad-lock` (`#14ABDD → #2D4B9B → #44378D → transparent`).
+- White padlock positioned on the left side (in production web/app, use official `symbol-white.png`); optional label at `Avenir Regular` at center left; thin arrow (`variant: cta`) or `SparkMark` (`variant: spark`) anchored to the right.
 
 ### 1.4 `Button`
-| Variante | Fundo | Texto | Borda | Caixa |
+| Variant | Background | Text | Border | Casing |
 |---|---|---|---|---|
-| `primary` | `linear-gradient(90deg, #14ABDD, #2D4B9B)` | `#FFFFFF` | nenhuma | CAIXA ALTA (700, `0.04em`) |
-| `secondary` | `#282758` | `#FFFFFF` | nenhuma | CAIXA ALTA (700, `0.04em`) |
-| `outline` | transparente | `#282758` | `2 px solid #282758` | CAIXA ALTA (700, `0.04em`) |
-| `ghost` | transparente | `#2D4B9B` | nenhuma | sentence case (600, `0`) |
-| `danger` *(extensão)* | `#C0492F` | `#FFFFFF` | nenhuma | CAIXA ALTA (700, `0.04em`) |
+| `primary` | `linear-gradient(90deg, #14ABDD, #2D4B9B)` | `#FFFFFF` | none | ALL CAPS (700, `0.04em`) |
+| `secondary` | `#282758` | `#FFFFFF` | none | ALL CAPS (700, `0.04em`) |
+| `outline` | transparent | `#282758` | `2 px solid #282758` | ALL CAPS (700, `0.04em`) |
+| `ghost` | transparent | `#2D4B9B` | none | sentence case (600, `0`) |
+| `danger` *(extension)* | `#C0492F` | `#FFFFFF` | none | ALL CAPS (700, `0.04em`) |
 
-- **Tamanhos:** `sm` (`12 px`, `8×16 px`), `md` (`14 px`, `12×22 px`), `lg` (`16 px`, `15×30 px`) — em interfaces interativas, garanta altura mínima de toque de `44 px`.
-- **Raio:** `--radius-pill` (`999 px`).
-- **Estados:** hover `filter: brightness(1.08)` (`180ms --ease-out`, sem trocar cor); active `scale(0.98)`; disabled `opacity: 0.45`; focus `--focus-ring`.
+- **Sizes:** `sm` (`12 px`, `8×16 px`), `md` (`14 px`, `12×22 px`), `lg` (`16 px`, `15×30 px`) — in interactive interfaces, ensure a minimum touch height of `44 px`.
+- **Radius:** `--radius-pill` (`999 px`).
+- **States:** hover `filter: brightness(1.08)` (`180ms --ease-out`, without changing color); activate `scale(0.98)`; disabled `opacity: 0.45`; focus `--focus-ring`.
 
 ### 1.5 `Card`
-| Tom | Fundo | Texto | Sombra / Borda |
+| Tone | Background | Text | Shadow/Border |
 |---|---|---|---|
-| `light` (padrão) | `#FFFFFF` | `#282758` | `--shadow-card` (ou `1 px solid #E8E8EE` em impressão/PDF) |
+| `light` (default) | `#FFFFFF` | `#282758` | `--shadow-card` (or `1 px solid #E8E8EE` in print/PDF) |
 | `paper` | `#FAFAFC` | `#282758` | `--shadow-card` |
 | `dark` | `#282758` | `#FFFFFF` | `--shadow-pop` + `1 px solid rgba(255,255,255,0.18)` |
 
-- **Raio:** `22 px` (`--radius-lg`) em social/web; `14 px` (`--radius-md`) em slides e PDFs.
-- **Padding:** `28 × 32 px` (web/social) ou `16 × 18 px` (slides compactos).
-- **Variante `accent`:** barra lateral esquerda de `6 px solid #14ABDD` (ideal para citações, cases e callouts executivos).
-- **Regras:** nunca empilhar cartão dentro de cartão; bordas coloridas de `2 px` somente quando carregam semântica (sucesso `#1E8E6A`, atenção `#C28A1B`, erro `#C0492F`, destaque `#2D4B9B`).
+- **Radius:** `22 px` (`--radius-lg`) on social/web; `14 px` (`--radius-md`) in slides and PDFs.
+- **Padding:** `28 × 32 px` (web/social) or `16 × 18 px` (compact slides).
+- **Variant `accent`:** left sidebar of `6 px solid #14ABDD` (ideal for quotes, cases and executive callouts).
+- **Rules:** never stack cards inside cards; `2 px` colored borders only when carrying semantics (success `#1E8E6A`, attention `#C28A1B`, error `#C0492F`, highlight `#2D4B9B`).
 
 ### 1.6 `Tag` / `Badge`
-- Raio `999 px`, padding `8 × 18 px` (ou `4 × 10 px` compacto), `13 px` (ou `10–11 px` compacto), peso `700`, CAIXA ALTA, tracking `0.1em`.
-- Tons: `light` (`#EAF0FB` + borda `#94ACDD` + texto `#2D4B9B`), `solid` (`#2D4B9B` + texto `#FFFFFF`), `dark` (`rgba(255,255,255,0.10)` + borda `rgba(255,255,255,0.18)` + texto `#FFFFFF`).
+- Radius `999 px`, padding `8 × 18 px` (or `4 × 10 px` compact), `13 px` (or `10–11 px` compact), weight `700`, ALL CAPS, tracking `0.1em`.
+- Shades: `light` (`#EAF0FB` + border `#94ACDD` + text `#2D4B9B`), `solid` (`#2D4B9B` + text `#FFFFFF`), `dark` (`rgba(255,255,255,0.10)` + border `rgba(255,255,255,0.18)` + text `#FFFFFF`).
 
 ### 1.7 `TitlePill`
-- Fundo `#2D4B9B`, texto `#FFFFFF`, `22 px`, peso `700`, padding `10 × 22 px` (ou `12 × 26 px`), raio `8 px`, texto sublinhado (`2 px`, offset `4 px`).
+- Background `#2D4B9B`, text `#FFFFFF`, `22 px`, weight `700`, padding `10 × 22 px` (or `12 × 26 px`), radius `8 px`, underlined text (`2 px`, offset `4 px`).
 
 ---
 
-## 2. Extensões Recomendadas para Produtos Web, Dashboards e Documentos
+## 2. Recommended Extensions for Web Products, Dashboards and Documents
 
-Os componentes abaixo não constam do kit original de social/slides; representam a extensão consistente dos tokens LAB1095 para produtos corporativos:
+The components below are not included in the original social/slides kit; represent the consistent extension of LAB1095 tokens for enterprise products:
 
-| Componente | Especificação coerente com tokens LAB1095 |
+| Component | Specification consistent with tokens LAB1095 |
 |---|---|
-| **Input / Select / Textarea** | Altura mínima `44 px`, raio `8 px` (`--radius-sm`), fundo `#FFFFFF`, borda `1 px solid #D4D4DC`, texto `#282758`, placeholder `#8A8A95`, foco `--focus-ring` (`#14ABDD`), erro com borda `#C0492F` + mensagem textual vinculada. |
-| **Table (Tabelas executivas/dados)** | Cabeçalho em `eyebrow` CAIXA ALTA (`#5F6074` ou `#282758` sobre `#F2F2F5`), linhas de `44–48 px` separadas por `1 px solid #E8E8EE`, sem zebra forte; números em `tabular-nums` alinhados à direita; scroll horizontal confinado ao container (nunca na página). |
-| **Alert / Callout** | Raio `14 px` (`--radius-md`), barra lateral esquerda de `4 px` na cor funcional (`#14ABDD` info, `#1E8E6A` sucesso, `#C28A1B` atenção, `#C0492F` erro) + fundo tonal suave correspondente (`5%–10%`). |
-| **Dialog / Modal** | Raio `22 px` (`--radius-lg`), `--shadow-pop`, fundo `#FFFFFF`, cabeçalho em `Avenir Bold` CAIXA ALTA; em confirmações destrutivas, foco inicial no botão `CANCELAR` e verbo explícito na ação destrutiva. |
-| **CodeBlock / ArtifactWindow** | Raio `14 px`, `JetBrains Mono` (`11–13 px`, sem ligaduras que escondam caracteres), barra superior com nome do arquivo/origem + tag de status; destaques semânticos com `#1E8E6A` (certo), `#C0492F` (erro), `#2D4B9B` (marca) e `#8A8A95` (comentário). |
-| **Frase-Síntese (`.sintese`)** | Fechamento de página/slide: barra vertical esquerda `4 px` em `#14ABDD`, texto em `#282758` (claro) ou `#FFFFFF` (escuro), 1 linha conclusiva. |
-| **Navigation / Header (Web)** | Container máximo `1200 px`, superfície `#FFFFFF` com borda inferior `#E8E8EE` (ou `#0B0B22` / `#282758` em header institucional escuro), `BrandMark` à esquerda respeitando clear space. |
+| **Input / Select / Textarea** | Minimum height `44 px`, radius `8 px` (`--radius-sm`), background `#FFFFFF`, border `1 px solid #D4D4DC`, text `#282758`, placeholder `#8A8A95`, focus `--focus-ring` (`#14ABDD`), error with border `#C0492F` + linked textual message. |
+| **Table (Executive/data tables)** | Header in `eyebrow` ALL CAPS (`#5F6074` or `#282758` over `#F2F2F5`), lines of `44–48 px` separated by `1 px solid #E8E8EE`, without strong zebra; numbers in `tabular-nums` aligned to the right; horizontal scroll confined to the container (never on the page). |
+| **Alert / Callout** | Radius `14 px` (`--radius-md`), left sidebar of `4 px` in functional color (`#14ABDD` info, `#1E8E6A` success, `#C28A1B` attention, `#C0492F` error) + corresponding soft tonal background (`5%–10%`). |
+| **Dialog / Modal** | Radius `22 px` (`--radius-lg`), `--shadow-pop`, background `#FFFFFF`, header in `Avenir Bold` UPPER CASE; in destructive confirmations, initial focus on the `CANCEL` button and explicit verb in the destructive action. |
+| **CodeBlock / ArtifactWindow** | Radius `14 px`, `JetBrains Mono` (`11–13 px`, without ligatures that hide characters), top bar with file name/source + status tag; semantic highlights with `#1E8E6A` (right), `#C0492F` (error), `#2D4B9B` (mark) and `#8A8A95` (comment). |
+| **Synthesis Sentence (`.sintese`)** | Page/slide closure: left vertical bar `4 px` in `#14ABDD`, text in `#282758` (light) or `#FFFFFF` (dark), 1 conclusive line. |
+| **Navigation / Header (Web)** | Maximum container `1200 px`, surface `#FFFFFF` with bottom border `#E8E8EE` (or `#0B0B22` / `#282758` in dark institutional header), `BrandMark` on the left respecting clear space. |
 
 ---
 
-## 3. Visualização de Dados e Gráficos (Data-Viz)
+## 3. Data Visualization and Graphs (Data-Viz)
 
-Todo gráfico (barras, linhas, rosca, funil, comparativos antes/depois, KPIs) deve obedecer à paleta LAB1095:
+Every chart (bars, lines, donut, funnel, before/after comparisons, KPIs) must comply with the LAB1095 palette:
 
-### 3.1 Ordem categórica de séries (máx. 5 séries)
-1. **Série principal / destaque:** `#2D4B9B` (fundo claro) ou `#14ABDD` (fundo escuro)
-2. **Série secundária / contraste:** `#14ABDD` (fundo claro) ou `#7BD4ED` (fundo escuro)
-3. **Série terciária:** `#44378D`
-4. **Série quaternária:** `#282758` (claro) ou `#94ACDD` (escuro)
-5. **Série de apoio / linha de base:** `#8A8A95` ou `#D4D4DC`
-- **Semântica explícita (antes vs. depois / meta / erro):** usar `#1E8E6A` (ganho/sucesso), `#C28A1B` (alerta), `#C0492F` (erro/perda), `#8A8A95` (linha de base neutra).
-- **Magenta (`#8D388D`):** apenas se necessário como contraste pontual de série de alto custo/destaque secundário; nunca como cor dominante do gráfico.
+### 3.1 Categorical order of series (max. 5 series)
+1. **Main/Featured Series:** `#2D4B9B` (light background) or `#14ABDD` (dark background)
+2. **Secondary series/contrast:** `#14ABDD` (light background) or `#7BD4ED` (dark background)
+3. **Tertiary series:** `#44378D`
+4. **Quaternary series:** `#282758` (light) or `#94ACDD` (dark)
+5. **Support/Baseline Series:** `#8A8A95` or `#D4D4DC`
+- **Explicit semantics (before vs. after/goal/error):** use `#1E8E6A` (win/success), `#C28A1B` (alert), `#C0492F` (error/loss), `#8A8A95` (neutral baseline).
+- **Magenta (`#8D388D`):** only if necessary as a specific contrast for a high-contrast series/secondary highlight; never as the dominant color of the graph.
 
-### 3.2 Boas práticas visuais de dados
-- **Rótulos diretos** nos valores das barras/pontos em vez de depender só de eixos pesados ou legendas distantes.
-- **Grade mínima:** linhas de grade finas (`1 px`, `#E8E8EE` no claro ou `rgba(255,255,255,0.12)` no escuro); remova bordas redundantes de caixa.
-- **Tipografia tabular:** `font-variant-numeric: tabular-nums` em todos os valores; padrão brasileiro de formatação (`1.668`, `99,77`, `62,0%`, `US$ 0,05`).
-- **Sempre citar fonte e data** abaixo do gráfico (`12 px`, `#8A8A95`).
+### 3.2 Visual data best practices
+- **Direct labels** on bar/point values instead of just relying on heavy axes or distant labels.
+- **Minimal grid:** fine grid lines (`1 px`, `#E8E8EE` in light or `rgba(255,255,255,0.12)` in dark); remove redundant box edges.
+- **Tabular typography:** `font-variant-numeric: tabular-nums` in all values; Brazilian formatting standard (`1.668`, `99,77`, `62,0%`, `US$ 0,05`).
+- **Always cite source and date** below the graph (`12 px`, `#8A8A95`).
 
 ---
 
-## 4. Linguagem de Movimento (UI e Diagramas Explicativos)
+## 4. Motion Language (UI and Explanatory Diagrams)
 
-### 4.1 Princípios
-1. **Movimento explica, não decora:** anime apenas o que comunica estado, transição, fluxo ou causa-efeito.
-2. **Sem bounce exagerado em UI:** use `--ease-out` (`cubic-bezier(0.22, 0.61, 0.36, 1)`).
-3. **Termina parado:** diagramas explicativos rodam 1 vez e param em estado final legível (crítico para exportação PDF e leitura).
+### 4.1 Principles
+1. **Movement explains, does not decorate:** animate only what communicates state, transition, flow or cause-effect.
+2. **No excessive bounce in UI:** use `--ease-out` (`cubic-bezier(0.22, 0.61, 0.36, 1)`).
+3. **Ends stopped:** explanatory diagrams run 1 time and stop in a readable final state (critical for PDF export and reading).
 
-### 4.2 Tokens de tempo
-- **Interface (Web/App):** hover `180ms` · mudança de estado `260ms` · entrada de bloco `480ms` (fade + `translateY(8–12px)`, sem scale pop) · pulso sutil do sparkle em hero `3s ease-in-out` (`scale 0.92 → 1.08`).
-- **Diagramas explicativos animados (Slides/Web):** `instant 150ms` · `quick 300ms` · `base 500–600ms` · `move 1100ms` · `journey 2400ms` · duração total da cena `6–9 s` em corte seco entre slides (sem crossfade entre slides).
+### 4.2 Time tokens
+- **Interface (Web/App):** hover `180ms` · state change `260ms` · block entrance `480ms` (fade + `translateY(8–12px)`, no scale pop) · subtle sparkle pulse in hero `3s ease-in-out` (`scale 0.92 → 1.08`).
+- **Animated explanatory diagrams (Slides/Web):** `instant 150ms` · `quick 300ms` · `base 500–600ms` · `move 1100ms` · `journey 2400ms` · total duration of the scene `6–9 s` in hard cut between slides (without crossfade between slides).
 
-### 4.3 Performance e acessibilidade
-- Anime apenas `transform`, `opacity` e `stroke-dashoffset`. **Proibido** animar `box-shadow` ou filtros SVG (`blur`, `feDropShadow`) em larga escala.
-- Em exportação estática (PDF/impressão/thumbnails) e sob `prefers-reduced-motion: reduce`, renderize diretamente o **estado final completo**.
+### 4.3 Performance and accessibility
+- Animate only `transform`, `opacity` and `stroke-dashoffset`. **Forbidden** animate `box-shadow` or SVG filters (`blur`, `feDropShadow`) on a large scale.
+- In static export (PDF/print/thumbnails) and under `prefers-reduced-motion: reduce`, directly render the **complete final state**.

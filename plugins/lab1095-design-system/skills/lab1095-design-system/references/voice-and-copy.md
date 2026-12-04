@@ -1,80 +1,80 @@
-# Tom de Voz, Copywriting e Escrita · LAB1095
+# Tone of Voice, Copywriting and Writing · LAB1095
 
-Diretrizes completas de linguagem verbal para slides, documentos, propostas, interfaces, e-mails e redes sociais.
-
----
-
-## 1. Personalidade e Posicionamento Verbal
-
-A LAB1095 escreve como entrega: **direta, levemente provocativa, orientada a negócios e pragmaticamente otimista sobre IA**.
-
-- **Arquétipo:** consultor brasileiro experiente que já colocou IA em produção em dezenas de empresas — **nunca** o entusiasmo artificial de "startup do Vale do Silício" nem jargão acadêmico distante da operação.
-- **Idioma padrão:** **Português do Brasil** (salvo quando o projeto exigir explicitamente outro idioma).
-- **Pessoa gramatical:**
-  - A empresa fala sempre como **"nós"** (*"Aceleramos sua jornada..."*, *"Construímos com o seu time..."*).
-  - O interlocutor é **"você"** ou **"sua empresa"**.
-  - **Nunca** usar primeira pessoa do singular (**"eu"**) em comunicações institucionais.
+Complete verbal language guidelines for slides, documents, proposals, interfaces, emails and social networks.
 
 ---
 
-## 2. Estrutura de Mensagem e Headlines
+## 1. Personality and Verbal Positioning
 
-### Padrão assinatura de headline: `Observação → Contradição → Convite`
+LAB1095 writes the way it delivers: **direct, mildly provocative, business-oriented and pragmatically optimistic about AI**.
 
-Exemplos reais aprovados da marca:
-- *"O MIT disse que a IA falha em 95% dos casos. Mas não é bem assim."*
-- *"Pare de competir com a IA. Comece a crescer com ela."*
-- *"A IA que viraliza não é a mesma que gera resultado."*
-- *"Você faz tudo igual. Mas não faz igual."*
-
-### Regras de redação
-1. **Títulos conclusivos, nunca descritivos vagos:** em vez de *"Resultados do projeto"*, escreva *"DE 15 DIAS PARA 01 DIA NA ANÁLISE"*.
-2. **Verbos imperativos ativos:** *Desbloqueie, Pare, Comece, Entenda, Conheça, Acelere, Meça, Prove, Construa.*
-3. **Números são recibos (evidência concreta):** prefira dados mensuráveis (*"15 dias para 01 dia"*, *"Meta: +50%"*, *"1/17 do custo"*, *"6 de 6"*) a adjetivos inflados (*"revolucionário"*, *"disruptivo"*, *"incrível"*).
-4. **Concisão cirúrgica:** frases curtas, ordem direta, voz ativa. Corte palavras de preenchimento.
-5. **Pontuação em slides e peças visuais:** **evite travessão (`—`)** — use vírgula, dois-pontos, ponto-e-vírgula ou duas frases curtas.
+- **Archetype:** experienced Brazilian consultant who has already put AI into production in dozens of companies — **never** the artificial enthusiasm of a "Silicon Valley startup" nor academic jargon far from the operation.
+- **Default language:** **Brazilian Portuguese** (unless the project explicitly requires another language).
+- **Grammatical person:**
+  - The company always talks like **"we"** (*"We accelerate your journey..."*, *"We build with your team..."*).
+  - The interlocutor is **"you"** or **"your company"**.
+  - **Never** use the first person singular (**"I"**) in institutional communications.
 
 ---
 
-## 3. Vocabulário: O que Usar e o que Evitar
+## 2. Message Structure and Headlines
 
-### Anglicismos aceitos (não traduzir à força quando o público já usa)
-- **Negócio e programas:** `Bootcamp`, `Workshop`, `Squad`, `Belt`, `Playbook`, `Case`, `KPI`, `ROI`.
-- **IA e engenharia:** `Prompt`, `Gen AI`, `RAG`, `Agent`, `MCP`, `Skill`, `Plugin`, `Eval`, `Hook`, `Harness`, `Sandbox`, `Vibecoding`, `Deploy`, `Commit`, `Diff`, `Lint`.
+### Signature headline pattern: `Observation → Contradiction → Invitation`
 
-### Termos que devem ficar em português
-- Prefira **fábrica de software** (em vez de *software factory*), **mentoria**, **governança**, **capacitação**, **executor / revisor / auditor**.
+Real approved examples of the brand:
+- *"MIT said that AI fails in 95% of cases. But that is not quite right."*
+- *"Stop competing with AI. Start growing with it."*
+- *"The AI that goes viral is not the same as the one that generates results."*
+- *"You do everything the same. But you don't do it the same."*
 
-### O que evitar / proibir
-| Evitar / Proibir | Motivo |
+### Writing rules
+1. **Conclusive titles, never vague descriptive ones:** instead of *"Project results"*, write *"FROM 15 DAYS TO 01 DAY IN ANALYSIS"*.
+2. **Active imperative verbs:** *Unlock, Stop, Start, Understand, Know, Accelerate, Measure, Prove, Build.*
+3. **Numbers are receipts (concrete evidence):** prefer measurable data (*"15 days to 01 day"*, *"Goal: +50%"*, *"1/17 of the cost"*, *"6 of 6"*) to inflated adjectives (*"revolutionary"*, *"disruptive"*, *"incredible"*).
+4. **Surgical conciseness:** short sentences, direct order, active voice. Cut filler words.
+5. **Punctuation in slides and visual pieces:** **avoid dashes (`—`)** — use a comma, colon, semicolon or two short sentences.
+
+---
+
+## 3. Vocabulary: What to Use and What to Avoid
+
+### Accepted anglicisms (do not forcefully translate when the public already uses them)
+- **Business and programs:** `Bootcamp`, `Workshop`, `Squad`, `Belt`, `Playbook`, `Case`, `KPI`, `ROI`.
+- **AI and engineering:** `Prompt`, `Gen AI`, `RAG`, `Agent`, `MCP`, `Skill`, `Plugin`, `Eval`, `Hook`, `Harness`, `Sandbox`, `Vibecoding`, `Deploy`, `Commit`, `Diff`, `Lint`.
+
+### Preferred terms in Brazilian Portuguese
+- Prefer the Brazilian Portuguese equivalents of **software factory**, **mentoring**, **governance**, **training**, and **executor / reviewer / auditor** over forced English borrowings.
+
+### What to avoid/prohibit
+| Avoid / Prohibit | Reason |
 |---|---|
-| Hype vazio (*"game-changer"*, *"revolução sem precedentes"*, *"mágica da IA"*) | Contradiz o posicionamento pragmático de `#RRIA` |
-| Primeira pessoa do singular (*"Eu criei..."*, *"Minha visão..."*) | A marca fala como `"nós"` |
-| Emojis como ícones em slides, PDFs, propostas, dashboards ou UI | Descaracteriza o rigor executivo da marca |
-| Clichês corporativos vazios (*"sinergia"*, *"alavancar paradigmas"*) | Dilui clareza e credibilidade |
-| Citações sem fonte | Sempre cite veículo/origem e data (`Fonte, dd/mm/aaaa`) |
+| Empty hype (*"game-changer"*, *"unprecedented revolution"*, *"AI magic"*) | Contradicts the pragmatic positioning of `#RRIA` |
+| First person singular (*"I created..."*, *"My vision..."*) | The brand speaks as `"we"` |
+| Emojis as icons in slides, PDFs, proposals, dashboards or UI | Mischaracterizes the brand's executive rigor |
+| Empty corporate cliches (*"synergy"*, *"leveraging paradigms"*) | Dilutes clarity and credibility |
+| Unsourced quotes | Always cite vehicle/origin and date (`Source, dd/mm/yyyy`) |
 
 ---
 
-## 4. Regras de Emoji por Canal
+## 4. Emoji Rules by Channel
 
-| Canal | Regra |
+| Channel | Rule |
 |---|---|
-| **Slides, PDFs, Propostas, Relatórios, Docs, Web/App UI, Diagramas** | **Proibido (0 emojis).** Use o símbolo oficial, `SparkMark` ou ícones geométricos Lucide/Hugeicons. |
-| **Legendas de redes sociais (Instagram / LinkedIn)** | Permitido **com parcimônia** apenas como marcador discreto de lista (`🔒`, `🚀`, `👇`, `✨`). Nunca dentro da arte gráfica principal como substituto de ícone. |
-| **E-mails corporativos** | Evitar no corpo; usar apenas no assunto se fizer parte de campanha específica de engajamento. |
+| **Slides, PDFs, Proposals, Reports, Docs, Web/App UI, Diagrams** | **Forbidden (0 emojis).** Use the official symbol, `SparkMark` or Lucide/Hugeicons geometric icons. |
+| **Social media captions (Instagram / LinkedIn)** | Allowed **with parsimony** only as a discrete list marker (`🔒`, `🚀`, `👇`, `✨`). Never within the main graphic art as an icon replacement. |
+| **Corporate emails** | Avoid in the body; only use in the subject if it is part of a specific engagement campaign. |
 
 ---
 
-## 5. Microcopy por Elemento
+## 5. Microcopy by Element
 
-| Elemento | Padrão verbal | Exemplo |
+| Element | Verbal pattern | Example |
 |---|---|---|
-| **Título (H1)** | CAIXA ALTA, 3–7 palavras, conclusivo, 1 palavra com destaque de cor | `ESCOLHER MODELO É DECISÃO **MEDIDA**` |
-| **Subtítulo** | caixa baixa, complementa o título com o "como" ou contexto | `como saímos do uso disperso para resultados governados` |
-| **Anotação de margem** | CAIXA ALTA (Architects Daughter), curta, observação lateral | `*NÃO EXAUSTIVO` · `*DADOS DE 2026` |
-| **CTA primário** | CAIXA ALTA, verbo imperativo + objeto direto curto | `CONHEÇA O PROGRAMA` · `INICIAR DIAGNÓSTICO` |
-| **Lock-Slider label** | Sentence case curto (1–3 palavras) | `Entenda…` · `Veja o case` · `Desbloqueie` |
-| **Estado vazio (UI — extensão)** | Direto, sem desculpas exageradas, com próximo passo claro | Título: `NENHUM PROJETO CADASTRADO` · Corpo: `Crie o primeiro projeto para acompanhar entregas e métricas.` · CTA: `CRIAR PROJETO` |
-| **Mensagem de erro (UI — extensão)** | Diz o que falhou + como corrigir, sem jargão cru nem culpa ao usuário | `Não foi possível salvar a configuração. Verifique a URL da API e tente novamente.` |
-| **Confirmação destrutiva (UI — extensão)** | Verbo destrutivo explícito no botão (nunca apenas "OK" ou "Sim") | Botão cancelar (foco inicial): `CANCELAR` · Botão destrutivo: `EXCLUIR RELATÓRIO` |
+| **Title (H1)** | CAPITAL CASE, 3–7 words, conclusive, 1 word with color highlighting | `CHOOSING A MODEL IS A **MEASURED** DECISION` |
+| **Subtitle** | lower case, complement the title with "how" or context | `how we moved from scattered use to governed results` |
+| **Margin note** | ALL CAPS (Architects Daughter), short, side observation | `*NOT EXHAUSTIVE` · `*2026 DATA` |
+| **Primary CTA** | CAPITAL CASE, imperative verb + short direct object | `EXPLORE THE PROGRAM` · `START THE ASSESSMENT` |
+| **Lock-Slider label** | Short case sentence (1–3 words) | `Understand…` · `See the case study` · `Unlock` |
+| **Empty state (UI — extension)** | Direct, without exaggerated excuses, with a clear next step | Title: `NO PROJECTS YET` · Body: `Create your first project to track deliverables and metrics.` · CTA: `CREATE PROJECT` |
+| **Error message (UI — extension)** | Tells what failed + how to fix it, without crude jargon or blaming the user | `Could not save the configuration. Check the API URL and try again.` |
+| **Destructive confirmation (UI — extension)** | Explicit destructive verb in the button (never just "OK" or "Yes") | Cancel button (initial focus): `CANCEL` · Destructive button: `DELETE REPORT` |
