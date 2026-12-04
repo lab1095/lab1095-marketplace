@@ -67,3 +67,10 @@ test('detects references to removed font files', () => fixture(({ root, put }) =
   put('plugins/demo/README.md', 'AvenirNextLTPro' + '-Regular' + '.otf');
   assert.match(validate(root).join('\n'), /reference to removed font file/);
 }));
+
+test('allows accented LAB1095 proper nouns but not other accents', () => fixture(({ root, put }) => {
+  put('plugins/demo/README.md', 'Projects: Laiki, S\u00f3lida.');
+  assert.deepEqual(validate(root), []);
+  put('plugins/demo/README.md', 'Projects: S\u00f3lida, a\u00e7\u00e3o.');
+  assert.match(validate(root).join('\n'), /Portuguese text/);
+}));

@@ -6,6 +6,13 @@ const schema = 'https://agent-plugins.org/schemas/1.0.0/';
 const companionExtensions = /\.(?:md|mdx|txt|json|yaml|yml|csv)$/i;
 // Escape the prohibited examples so this validator does not flag its own source.
 const portuguese = new RegExp('[\\u00e3\\u00f5\\u00e7\\u00e1\\u00e9\\u00ed\\u00f3\\u00fa\\u00e2\\u00ea\\u00f4\\u00e0]|\\b(?:voc\\u00ea|n\\u00e3o|p\u0061ra|u\u006da|d\u006fs|d\u0061s|p\u0065lo|p\u0065la|tamb\\u00e9m|ent\\u00e3o|portugu\\u00eas)\\b', 'iu');
+// Proper nouns that legitimately carry Portuguese accents (LAB1095 project names).
+const properNouns = ['S\\u00f3lida'].map(name => new RegExp(`\\b${name}\\b`, 'gu'));
+
+function hasPortuguese(content) {
+  const stripped = properNouns.reduce((text, name) => text.replace(name, ''), content);
+  return portuguese.test(stripped);
+}
 
 function files(dir) {
   if (!existsSync(dir)) return [];
@@ -105,7 +112,7 @@ function checkText(root, report) {
     if (bytes.includes(0)) continue;
     const content = bytes.toString('utf8');
     if (content.includes('\ufffd')) continue;
-    if (portuguese.test(content)) report(file, 'Portuguese text detected');
+    if (hasPortuguese(content)) report(file, 'Portuguese text detected');
     if (/AvenirNextLTPro[^\s"')]*\.otf/i.test(content)) report(file, 'reference to removed font file');
   }
 }

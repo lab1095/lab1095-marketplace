@@ -19,7 +19,7 @@ Complete positioning reference, brand assets, logo/symbol rules, co-branding, ph
 |---|---|---|
 | 01 | **AI Belts® / Bootcamps — Training** | Track training (White → Yellow → Blue → Purple → Black) for business, leadership and AI engineering areas. |
 | 02 | **Consulting — AI Governance** | Structuring Responsible AI: governance model, processes, toolkit, policy and Gen AI playbook (*AI Excellence Framework*). |
-| 03 | **Development — Automations & Agents** | Squads allocated building real applications and automations (e.g.: *Laiki*, *Solida*). |
+| 03 | **Development — Automations & Agents** | Squads allocated building real applications and automations (e.g.: *Laiki*, *Sólida*). |
 
 ### Methodologies and intellectual property
 - **SPARK** ("The PDCA of AI"): **S**can · **P**rompt (POPAF) · **A**pply · **R**eview · **K**nowledge Loop.
