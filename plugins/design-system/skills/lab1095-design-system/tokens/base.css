@@ -1,0 +1,229 @@
+/* ============================================================
+   LAB1095 — Framework-Agnostic Semantic Classes & Primitives
+   Import fonts.css and tokens.css before this file.
+   ============================================================ */
+
+/* -------- Typography Classes -------- */
+.lab-eyebrow {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+.lab-h1 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h1);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  text-transform: uppercase;
+  color: var(--fg-1);
+  text-wrap: balance;
+}
+
+.lab-h1--display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-hero);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+  color: var(--fg-1);
+}
+
+.lab-h2 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h2);
+  line-height: var(--lh-snug);
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+.lab-subtitle {
+  font-family: var(--font-display);
+  font-weight: var(--fw-thin);
+  font-size: var(--fs-h3);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+  text-transform: none;
+}
+
+.lab-body {
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+}
+
+.lab-body-bold {
+  font-family: var(--font-body);
+  font-weight: var(--fw-heavy);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+}
+
+.lab-note {
+  font-family: var(--font-note);
+  font-weight: var(--fw-regular);
+  font-size: var(--fs-body);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--fg-1);
+}
+
+/* Highlight word inside a headline: ONE word max per title */
+.lab-mark        { color: var(--fg-accent-deep); font-weight: inherit; }
+.lab-mark--cyan  { color: var(--fg-accent); }
+.lab-mark--white { color: var(--lab-white); }
+.lab-dark .lab-mark,
+[data-theme="dark"] .lab-mark { color: var(--fg-accent); }
+
+/* -------- Brand Primitives -------- */
+.lab-title-pill {
+  display: inline-block;
+  padding: 10px 22px;
+  background: var(--bg-callout);
+  color: var(--lab-white);
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-h4);
+  line-height: 1;
+  border-radius: var(--radius-sm);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.lab-brand-stripe {
+  height: 5px;
+  width: 100%;
+  background: var(--grad-brand);
+}
+
+.lab-card {
+  background: var(--bg-card);
+  color: var(--fg-1);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-card);
+}
+
+.lab-card--paper {
+  background: var(--lab-paper);
+}
+
+.lab-card--dark {
+  background: var(--lab-navy);
+  color: var(--lab-white);
+  box-shadow: var(--shadow-pop);
+}
+
+.lab-card--accent {
+  border-left: 6px solid var(--lab-cyan);
+}
+
+.lab-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1;
+  background: var(--lab-blue-50);
+  border: 1px solid var(--lab-blue-200);
+  color: var(--lab-blue);
+}
+
+.lab-tag--solid {
+  background: var(--lab-blue);
+  border-color: var(--lab-blue);
+  color: var(--lab-white);
+}
+
+.lab-tag--dark {
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid var(--stroke-dark);
+  color: var(--lab-white);
+}
+
+.lab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-small);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: var(--grad-cta);
+  color: var(--lab-white);
+  transition: filter var(--dur-hover) var(--ease-out), transform var(--dur-hover) var(--ease-out);
+}
+
+.lab-btn:hover:not(:disabled)  { filter: brightness(1.08); }
+.lab-btn:active:not(:disabled) { transform: scale(0.98); }
+.lab-btn:focus-visible         { outline: none; box-shadow: var(--focus-ring); }
+.lab-btn:disabled              { opacity: 0.45; cursor: not-allowed; }
+
+.lab-btn--secondary { background: var(--lab-navy); color: var(--lab-white); }
+.lab-btn--outline   { background: transparent; color: var(--lab-navy); border: 2px solid var(--lab-navy); }
+.lab-btn--ghost     { background: transparent; color: var(--lab-blue); text-transform: none; letter-spacing: 0; font-weight: var(--fw-demi); }
+.lab-btn--danger    { background: var(--fn-danger); color: var(--lab-white); }
+
+/* Lock-Slider (Social & Hero Signature CTA Bar) */
+.lab-lock-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 76px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+  padding: 0 24px;
+  color: var(--lab-white);
+}
+
+.lab-lock-slider::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 38%;
+  background: var(--grad-lock);
+  border-radius: var(--radius-pill);
+}
+
+.lab-lock-slider > * {
+  position: relative;
+  z-index: 2;
+}
+
+.lab-lock-slider--light {
+  border-color: rgba(40, 39, 88, 0.16);
+  color: var(--lab-navy);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

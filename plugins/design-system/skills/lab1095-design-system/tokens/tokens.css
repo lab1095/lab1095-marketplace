@@ -1,0 +1,165 @@
+/* ============================================================
+   LAB1095 — Design System Tokens (Framework-Agnostic CSS)
+   Five brand hexes carry the whole identity. Never mix with
+   off-brand palettes; use derived tonal ramps and desaturated
+   functional colors only.
+   ============================================================ */
+
+:root {
+  /* -------- Primary Brand Palette (Canonical) -------- */
+  --lab-cyan:    #14ABDD; /* signature accent: highlight word (dark), sparkle, slider start */
+  --lab-navy:    #282758; /* darkest core color: primary headline (light), dark surfaces */
+  --lab-blue:    #2D4B9B; /* royal blue: primary fill, title pills, highlight word (light) */
+  --lab-purple:  #44378D; /* deep indigo: gradient mid-point, slider fade */
+  --lab-magenta: #8D388D; /* magenta: gradient far endpoint only, never headlines */
+
+  /* -------- Tonal Ramps (Derived) -------- */
+  --lab-cyan-50:  #E5F6FB;
+  --lab-cyan-100: #B7E7F4;
+  --lab-cyan-200: #7BD4ED;
+  --lab-cyan-400: #14ABDD;
+  --lab-cyan-600: #0E89B2;
+  --lab-cyan-700: #0A6685;
+
+  --lab-blue-50:  #EAF0FB;
+  --lab-blue-200: #94ACDD;
+  --lab-blue-400: #2D4B9B;
+  --lab-blue-700: #1E3469;
+
+  --lab-navy-700: #1A1A40;
+  --lab-navy-800: #141433;
+  --lab-navy-900: #0B0B22;
+
+  /* -------- Neutrals -------- */
+  --lab-black:    #0A0A0A;
+  --lab-ink:      #15151F;
+  --lab-charcoal: #333333;
+  --lab-gray-700: #4B4B57;
+  --lab-gray-500: #8A8A95;
+  --lab-gray-300: #D4D4DC;
+  --lab-gray-200: #E8E8EE;
+  --lab-gray-100: #F2F2F5;
+  --lab-paper:    #FAFAFC;
+  --lab-white:    #FFFFFF;
+
+  /* -------- Functional (Desaturated to harmonize with brand palette) -------- */
+  --fn-success:      #1E8E6A;
+  --fn-success-dark: #2BB689;
+  --fn-warning:      #C28A1B;
+  --fn-warning-dark: #E5A93C;
+  --fn-danger:       #C0492F;
+  --fn-danger-dark:  #E86A50;
+
+  /* -------- Semantic Tokens (Light Surface Default) -------- */
+  --fg-1:           var(--lab-navy);
+  --fg-2:           var(--lab-gray-700);
+  --fg-3:           var(--lab-gray-500);
+  --fg-inv:         var(--lab-white);
+  --fg-accent:      var(--lab-cyan);
+  --fg-accent-deep: var(--lab-blue);
+
+  --bg-1:       var(--lab-white);
+  --bg-2:       var(--lab-paper);
+  --bg-muted:   var(--lab-gray-100);
+  --bg-card:    var(--lab-white);
+  --bg-dark-1:  var(--lab-navy-900);
+  --bg-dark-2:  var(--lab-navy);
+  --bg-callout: var(--lab-blue);
+
+  --stroke-1:    var(--lab-gray-200);
+  --stroke-2:    var(--lab-gray-300);
+  --stroke-dark: rgba(255, 255, 255, 0.18);
+
+  /* -------- Signature Gradients (Restricted Placements Only) -------- */
+  --grad-lock:  linear-gradient(90deg, #14ABDD 0%, #2D4B9B 45%, #44378D 80%, rgba(68, 55, 141, 0) 100%);
+  --grad-brand: linear-gradient(90deg, #14ABDD 0%, #2D4B9B 33%, #44378D 66%, #8D388D 100%);
+  --grad-cover: linear-gradient(180deg, #0B0B22 0%, #282758 60%, #2D4B9B 100%);
+  --grad-cta:   linear-gradient(90deg, #14ABDD 0%, #2D4B9B 100%);
+  --grad-spark: radial-gradient(circle at 50% 50%, #7BD4ED 0%, #14ABDD 35%, #2D4B9B 70%, transparent 100%);
+
+  /* -------- Typography Families -------- */
+  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-body:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-logo:    "DM Sans", "Avenir Next LT Pro", Arial, sans-serif;
+  --font-note:    "Architects Daughter", "Bradley Hand", cursive;
+  --font-mono:    "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* -------- Typography Scale (Rooted in 1080p Canvas) -------- */
+  --fs-hero:    84px;
+  --fs-h1:      56px;
+  --fs-h2:      40px;
+  --fs-h3:      28px;
+  --fs-h4:      22px;
+  --fs-body-lg: 20px;
+  --fs-body:    17px;
+  --fs-small:   14px;
+  --fs-eyebrow: 13px;
+  --fs-caption: 12px;
+
+  --fw-thin:    200;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-demi:    600;
+  --fw-bold:    700;
+  --fw-heavy:   800;
+
+  --lh-tight:  1.05;
+  --lh-snug:   1.15;
+  --lh-normal: 1.4;
+  --lh-loose:  1.6;
+
+  --tracking-tight:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.12em;
+
+  /* -------- Spacing (8-Point Scale) -------- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* -------- Corner Radii -------- */
+  --radius-xs:   4px;
+  --radius-sm:   8px;   /* title pills, form controls */
+  --radius-md:   14px;  /* slide cards, alerts */
+  --radius-lg:   22px;  /* social cards, dialogs */
+  --radius-xl:   32px;
+  --radius-pill: 999px; /* lock-slider, tags, CTA buttons */
+
+  /* -------- Elevation (Navy-Tinted Soft Shadows) -------- */
+  --shadow-card: 0 6px 18px rgba(15, 15, 50, 0.08), 0 1px 3px rgba(15, 15, 50, 0.06);
+  --shadow-pop:  0 18px 44px rgba(15, 15, 50, 0.18);
+  --shadow-glow: 0 0 32px rgba(20, 171, 221, 0.45); /* sparkle motif only */
+
+  /* -------- Motion -------- */
+  --ease-out:    cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-instant: 150ms;
+  --dur-hover:   180ms;
+  --dur-state:   260ms;
+  --dur-slidein: 480ms;
+
+  /* -------- Focus Ring (Product Extension) -------- */
+  --focus-ring: 0 0 0 3px rgba(20, 171, 221, 0.35);
+}
+
+/* Dark Theme Scope */
+[data-theme="dark"],
+.lab-dark {
+  --bg-1:       var(--lab-navy-900);
+  --bg-2:       var(--lab-navy-800);
+  --bg-card:    var(--lab-navy);
+  --fg-1:       var(--lab-white);
+  --fg-2:       rgba(255, 255, 255, 0.82);
+  --fg-3:       #9FA2C2;
+  --stroke-1:   var(--stroke-dark);
+  --fn-success: var(--fn-success-dark);
+  --fn-warning: var(--fn-warning-dark);
+  --fn-danger:  var(--fn-danger-dark);
+}

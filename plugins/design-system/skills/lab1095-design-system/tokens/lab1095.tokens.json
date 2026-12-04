@@ -1,0 +1,228 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "brand": "LAB1095",
+    "tagline": "Desbloqueando o Poder da IA",
+    "movement": "#RRIA — Resultados Reais com Inteligência Artificial",
+    "version": "2.0.0",
+    "format": "W3C DTCG (vendor-neutral)"
+  },
+  "color": {
+    "brand": {
+      "cyan": {
+        "$value": "#14ABDD",
+        "$type": "color",
+        "$description": "Signature accent: highlight word (dark bg), sparkle motif, leading edge of lock-slider"
+      },
+      "navy": {
+        "$value": "#282758",
+        "$type": "color",
+        "$description": "Darkest core brand color: primary headline on light, dark surfaces"
+      },
+      "blue": {
+        "$value": "#2D4B9B",
+        "$type": "color",
+        "$description": "Royal blue: primary fill, title pills, highlight word (light bg), bars"
+      },
+      "purple": {
+        "$value": "#44378D",
+        "$type": "color",
+        "$description": "Deep indigo: gradient mid-point and slider fade"
+      },
+      "magenta": {
+        "$value": "#8D388D",
+        "$type": "color",
+        "$description": "Gradient far endpoint only; use sparingly, never for headlines"
+      }
+    },
+    "ramp": {
+      "cyan": {
+        "50":  { "$value": "#E5F6FB", "$type": "color" },
+        "100": { "$value": "#B7E7F4", "$type": "color" },
+        "200": { "$value": "#7BD4ED", "$type": "color" },
+        "400": { "$value": "#14ABDD", "$type": "color" },
+        "600": { "$value": "#0E89B2", "$type": "color" },
+        "700": { "$value": "#0A6685", "$type": "color" }
+      },
+      "blue": {
+        "50":  { "$value": "#EAF0FB", "$type": "color" },
+        "200": { "$value": "#94ACDD", "$type": "color" },
+        "400": { "$value": "#2D4B9B", "$type": "color" },
+        "700": { "$value": "#1E3469", "$type": "color" }
+      },
+      "navy": {
+        "700": { "$value": "#1A1A40", "$type": "color" },
+        "800": { "$value": "#141433", "$type": "color" },
+        "900": { "$value": "#0B0B22", "$type": "color" }
+      }
+    },
+    "neutral": {
+      "black":    { "$value": "#0A0A0A", "$type": "color" },
+      "ink":      { "$value": "#15151F", "$type": "color" },
+      "charcoal": { "$value": "#333333", "$type": "color" },
+      "gray-700": { "$value": "#4B4B57", "$type": "color" },
+      "gray-500": { "$value": "#8A8A95", "$type": "color" },
+      "gray-300": { "$value": "#D4D4DC", "$type": "color" },
+      "gray-200": { "$value": "#E8E8EE", "$type": "color" },
+      "gray-100": { "$value": "#F2F2F5", "$type": "color" },
+      "paper":    { "$value": "#FAFAFC", "$type": "color" },
+      "white":    { "$value": "#FFFFFF", "$type": "color" }
+    },
+    "functional": {
+      "success":      { "$value": "#1E8E6A", "$type": "color", "$description": "Desaturated green for light surfaces" },
+      "success-dark": { "$value": "#2BB689", "$type": "color", "$description": "Desaturated green for dark surfaces" },
+      "warning":      { "$value": "#C28A1B", "$type": "color", "$description": "Desaturated amber for light surfaces" },
+      "warning-dark": { "$value": "#E5A93C", "$type": "color", "$description": "Desaturated amber for dark surfaces" },
+      "danger":       { "$value": "#C0492F", "$type": "color", "$description": "Desaturated red for light surfaces" },
+      "danger-dark":  { "$value": "#E86A50", "$type": "color", "$description": "Desaturated red for dark surfaces" }
+    },
+    "semantic": {
+      "light": {
+        "bg-primary":      { "$value": "#FFFFFF", "$type": "color" },
+        "bg-surface":      { "$value": "#FAFAFC", "$type": "color" },
+        "bg-muted":        { "$value": "#F2F2F5", "$type": "color" },
+        "fg-primary":      { "$value": "#282758", "$type": "color" },
+        "fg-secondary":    { "$value": "#4B4B57", "$type": "color" },
+        "fg-muted":        { "$value": "#8A8A95", "$type": "color" },
+        "accent-headline": { "$value": "#2D4B9B", "$type": "color" },
+        "accent-signal":   { "$value": "#14ABDD", "$type": "color" },
+        "border":          { "$value": "#E8E8EE", "$type": "color" },
+        "border-strong":   { "$value": "#D4D4DC", "$type": "color" }
+      },
+      "dark": {
+        "bg-primary":      { "$value": "#0B0B22", "$type": "color" },
+        "bg-surface":      { "$value": "#282758", "$type": "color" },
+        "bg-elevated":     { "$value": "#141433", "$type": "color" },
+        "fg-primary":      { "$value": "#FFFFFF", "$type": "color" },
+        "fg-secondary":    { "$value": "rgba(255, 255, 255, 0.82)", "$type": "color" },
+        "fg-muted":        { "$value": "#9FA2C2", "$type": "color" },
+        "accent-headline": { "$value": "#14ABDD", "$type": "color" },
+        "accent-signal":   { "$value": "#7BD4ED", "$type": "color" },
+        "border":          { "$value": "rgba(255, 255, 255, 0.18)", "$type": "color" }
+      }
+    }
+  },
+  "gradient": {
+    "lock": {
+      "$value": "linear-gradient(90deg, #14ABDD 0%, #2D4B9B 45%, #44378D 80%, rgba(68,55,141,0) 100%)",
+      "$type": "other",
+      "$description": "Lock-slider CTA pill interior (left 38%)"
+    },
+    "brand": {
+      "$value": "linear-gradient(90deg, #14ABDD 0%, #2D4B9B 33%, #44378D 66%, #8D388D 100%)",
+      "$type": "other",
+      "$description": "Full brand sweep for thin top accent stripes (4-6px), never full backgrounds"
+    },
+    "cover": {
+      "$value": "linear-gradient(180deg, #0B0B22 0%, #282758 60%, #2D4B9B 100%)",
+      "$type": "other",
+      "$description": "Dark hero/cover navy depth gradient"
+    },
+    "button-primary": {
+      "$value": "linear-gradient(90deg, #14ABDD 0%, #2D4B9B 100%)",
+      "$type": "other",
+      "$description": "Primary CTA pill button fill"
+    },
+    "spark": {
+      "$value": "radial-gradient(circle at 50% 50%, #7BD4ED 0%, #14ABDD 35%, #2D4B9B 70%, transparent 100%)",
+      "$type": "other",
+      "$description": "Cyan glow reserved exclusively for the sparkle motif"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": {
+        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", "Arial", "sans-serif"],
+        "$type": "fontFamily",
+        "$description": "Primary brand typeface (Linotype licensed). Free approved fallbacks: DM Sans, Inter."
+      },
+      "body": {
+        "$value": ["Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", "Arial", "sans-serif"],
+        "$type": "fontFamily"
+      },
+      "logo": {
+        "$value": ["DM Sans", "Avenir Next LT Pro", "Arial", "sans-serif"],
+        "$type": "fontFamily",
+        "$description": "Logo lockup ONLY (LAB regular 400, 1095 medium 500)"
+      },
+      "note": {
+        "$value": ["Architects Daughter", "Bradley Hand", "cursive"],
+        "$type": "fontFamily",
+        "$description": "Handwritten margin annotations ONLY, always UPPERCASE, small doses"
+      },
+      "mono": {
+        "$value": ["JetBrains Mono", "Fira Code", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
+        "$type": "fontFamily",
+        "$description": "Technical code, CLI commands, and terminal artifacts only"
+      }
+    },
+    "fontWeight": {
+      "thin":    { "$value": 200, "$type": "fontWeight" },
+      "regular": { "$value": 400, "$type": "fontWeight" },
+      "medium":  { "$value": 500, "$type": "fontWeight" },
+      "demi":    { "$value": 600, "$type": "fontWeight" },
+      "bold":    { "$value": 700, "$type": "fontWeight" },
+      "heavy":   { "$value": 800, "$type": "fontWeight" }
+    },
+    "fontSize": {
+      "hero":    { "$value": "84px", "$type": "dimension" },
+      "h1":      { "$value": "56px", "$type": "dimension" },
+      "h2":      { "$value": "40px", "$type": "dimension" },
+      "h3":      { "$value": "28px", "$type": "dimension" },
+      "h4":      { "$value": "22px", "$type": "dimension" },
+      "body-lg": { "$value": "20px", "$type": "dimension" },
+      "body":    { "$value": "17px", "$type": "dimension" },
+      "small":   { "$value": "14px", "$type": "dimension" },
+      "eyebrow": { "$value": "13px", "$type": "dimension" },
+      "caption": { "$value": "12px", "$type": "dimension" }
+    },
+    "lineHeight": {
+      "tight":  { "$value": 1.05, "$type": "number" },
+      "snug":   { "$value": 1.15, "$type": "number" },
+      "normal": { "$value": 1.4,  "$type": "number" },
+      "loose":  { "$value": 1.6,  "$type": "number" }
+    },
+    "letterSpacing": {
+      "tight":  { "$value": "-0.01em", "$type": "dimension" },
+      "normal": { "$value": "0em",     "$type": "dimension" },
+      "wide":   { "$value": "0.12em",  "$type": "dimension" }
+    }
+  },
+  "spacing": {
+    "1":  { "$value": "4px",   "$type": "dimension" },
+    "2":  { "$value": "8px",   "$type": "dimension" },
+    "3":  { "$value": "12px",  "$type": "dimension" },
+    "4":  { "$value": "16px",  "$type": "dimension" },
+    "5":  { "$value": "24px",  "$type": "dimension" },
+    "6":  { "$value": "32px",  "$type": "dimension" },
+    "7":  { "$value": "48px",  "$type": "dimension" },
+    "8":  { "$value": "64px",  "$type": "dimension" },
+    "9":  { "$value": "96px",  "$type": "dimension" },
+    "10": { "$value": "128px", "$type": "dimension" }
+  },
+  "radius": {
+    "xs":   { "$value": "4px",   "$type": "dimension" },
+    "sm":   { "$value": "8px",   "$type": "dimension" },
+    "md":   { "$value": "14px",  "$type": "dimension" },
+    "lg":   { "$value": "22px",  "$type": "dimension" },
+    "xl":   { "$value": "32px",  "$type": "dimension" },
+    "pill": { "$value": "999px", "$type": "dimension" }
+  },
+  "shadow": {
+    "card": { "$value": "0 6px 18px rgba(15, 15, 50, 0.08), 0 1px 3px rgba(15, 15, 50, 0.06)", "$type": "other" },
+    "pop":  { "$value": "0 18px 44px rgba(15, 15, 50, 0.18)", "$type": "other" },
+    "glow": { "$value": "0 0 32px rgba(20, 171, 221, 0.45)", "$type": "other", "$description": "Sparkle motif only" }
+  },
+  "motion": {
+    "easing": {
+      "out":    { "$value": "cubic-bezier(0.22, 0.61, 0.36, 1)", "$type": "cubicBezier" },
+      "in-out": { "$value": "cubic-bezier(0.65, 0, 0.35, 1)",    "$type": "cubicBezier" }
+    },
+    "duration": {
+      "instant": { "$value": "150ms", "$type": "duration" },
+      "hover":   { "$value": "180ms", "$type": "duration" },
+      "state":   { "$value": "260ms", "$type": "duration" },
+      "slidein": { "$value": "480ms", "$type": "duration" }
+    }
+  }
+}

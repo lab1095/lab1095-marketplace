@@ -1,0 +1,68 @@
+/* ============================================================
+   LAB1095 — Optional Tailwind CSS v4 @theme Preset
+   Import only in Tailwind v4 projects; core design system is
+   framework-agnostic (see tokens.css and lab1095.tokens.json).
+   ============================================================ */
+
+@theme {
+  /* Brand colors */
+  --color-lab-cyan:       #14ABDD;
+  --color-lab-cyan-50:    #E5F6FB;
+  --color-lab-cyan-100:   #B7E7F4;
+  --color-lab-cyan-200:   #7BD4ED;
+  --color-lab-cyan-600:   #0E89B2;
+  --color-lab-cyan-700:   #0A6685;
+
+  --color-lab-navy:       #282758;
+  --color-lab-navy-700:   #1A1A40;
+  --color-lab-navy-800:   #141433;
+  --color-lab-navy-900:   #0B0B22;
+
+  --color-lab-blue:       #2D4B9B;
+  --color-lab-blue-50:    #EAF0FB;
+  --color-lab-blue-200:   #94ACDD;
+  --color-lab-blue-700:   #1E3469;
+
+  --color-lab-purple:     #44378D;
+  --color-lab-magenta:    #8D388D;
+
+  /* Neutrals */
+  --color-lab-black:      #0A0A0A;
+  --color-lab-ink:        #15151F;
+  --color-lab-charcoal:   #333333;
+  --color-lab-gray-700:   #4B4B57;
+  --color-lab-gray-500:   #8A8A95;
+  --color-lab-gray-300:   #D4D4DC;
+  --color-lab-gray-200:   #E8E8EE;
+  --color-lab-gray-100:   #F2F2F5;
+  --color-lab-paper:      #FAFAFC;
+  --color-lab-white:      #FFFFFF;
+
+  /* Functional (desaturated) */
+  --color-lab-success:      #1E8E6A;
+  --color-lab-success-dark: #2BB689;
+  --color-lab-warning:      #C28A1B;
+  --color-lab-warning-dark: #E5A93C;
+  --color-lab-danger:       #C0492F;
+  --color-lab-danger-dark:  #E86A50;
+
+  /* Fonts */
+  --font-display: "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-sans:    "Avenir Next LT Pro", "Avenir Next", "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-logo:    "DM Sans", "Avenir Next LT Pro", Arial, sans-serif;
+  --font-note:    "Architects Daughter", "Bradley Hand", cursive;
+  --font-mono:    "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-lab-xs:   4px;
+  --radius-lab-sm:   8px;
+  --radius-lab-md:   14px;
+  --radius-lab-lg:   22px;
+  --radius-lab-xl:   32px;
+  --radius-lab-pill: 999px;
+
+  /* Shadows */
+  --shadow-lab-card: 0 6px 18px rgba(15, 15, 50, 0.08), 0 1px 3px rgba(15, 15, 50, 0.06);
+  --shadow-lab-pop:  0 18px 44px rgba(15, 15, 50, 0.18);
+  --shadow-lab-glow: 0 0 32px rgba(20, 171, 221, 0.45);
+}
