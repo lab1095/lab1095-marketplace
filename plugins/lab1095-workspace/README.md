@@ -19,3 +19,7 @@ The plugin connects four servers:
 6. Test it: ask your bot for your unread email count, your next meeting, and three Slack channel names.
 
 Do not choose **Install for organization**: it shares one login.
+
+## Guided setup
+
+After **Add skills**, type `me ajuda a configurar` (or `/lab1095-setup`) in the bot's chat. The `lab1095-setup` skill checks which apps are signed in, creates the two daily routines, optionally adds LAB1095 instructions, sends a WhatsApp Web QR print to scan, and ends with a checklist.
