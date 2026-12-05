@@ -30,6 +30,8 @@ The steps, always in this order:
 - **Verify before you say it is done.** Re-check the tools, `schedule_list`, `update_bot`, or the screen first. If you could not check, say so.
 - **Read-only during setup.** Never send, reply, forward, react, delete or archive anything in Gmail, Slack or WhatsApp. In steps 1 to 4, don't call app tools to read email or messages.
 - **Routines and instructions come before any screen work.** WhatsApp is step 4 for this reason.
+- **Links and steps go in a normal message.** Write any link, path or list of steps in your reply text, before the `ask_user` call. `ask_user` shows its `detail` as plain text, so links there can't be clicked. Keep the `ask_user` question short and link-free.
+- **Never use connect cards for the 4 apps.** Gmail, Google Calendar, Google Drive and Slack come from the LAB1095 Workspace plugin. Never call `connect_app`, `add_mcp_server` or `remove_mcp_server` for them, even if a tool suggests it. Always give the Connect apps link from step 1.
 - **Skipping is fine.** If the user skips a step, mark it ⏭ in the checklist, say it in one line, and `ask_user` to continue to the next step. Never end a turn without a way forward.
 - **Off-topic questions:** answer briefly, then offer to resume the setup.
 
@@ -55,7 +57,7 @@ A group name may end with a suffix in parentheses. Match on the start of the nam
 
 **Show** one line per app, ✓ or ✗.
 
-**If any app is ✗,** give these steps:
+**If any app is ✗,** don't try to connect it yourself: no `connect_app`, no `add_mcp_server`, and no connect card. In the same normal message as the ✓/✗ list, before the `ask_user` call, give the link and these steps:
 
 - Open https://agents.lab1095.dev/app?integrations
 - Search for `LAB1095` and open **LAB1095 Workspace**.
@@ -64,8 +66,10 @@ A group name may end with a suffix in parentheses. Match on the start of the nam
   - Slack: check that the workspace is **LAB1095**, then **Allow**.
 - Each row shows a green ✓ when it's done.
 
-Then `ask_user` "Tell me when you're done", with the options "Done", "Skip for now" and "I need help".
+Then `ask_user` with only the short question "Tell me when you're done", no link and no `detail`, with the options "Done", "Skip for now" and "I need help".
 
+- **"Skip for now":** mark the ✗ apps ⏭ and start step 2 right away.
+- **"I need help":** use the Troubleshooting section.
 - **"Done":** check again from scratch and show the new list. Rakazo doesn't tell you when a sign-in finishes, so only this re-check counts.
 - **Still ✗ after two rounds:** use the Troubleshooting section.
 

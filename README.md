@@ -5,7 +5,7 @@ Public distribution repository for LAB1095 agent plugins. Content is proprietary
 | Plugin | Version | Purpose |
 | --- | --- | --- |
 | [LAB1095 Design System](plugins/lab1095-design-system/) | 1.1.0 | Brand identity, tokens, assets, and guidance. |
-| [LAB1095 Workspace](plugins/lab1095-workspace/) | 1.0.0 | Gmail, Calendar, Drive, and Slack. Rakazo only for now. |
+| [LAB1095 Workspace](plugins/lab1095-workspace/) | 1.1.1 | Gmail, Calendar, Drive, and Slack. Rakazo only for now. |
 | [LAB1095 Cloudflare](plugins/lab1095-cloudflare/) | 1.0.0 | Cloudflare's official MCP server: DNS, Workers, tunnels, and docs. |
 
 ## Install

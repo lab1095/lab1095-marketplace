@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-05
+
+### Fixed
+
+- `lab1095-setup` no longer tries an in-chat connect card for Gmail, Google Calendar, Google Drive, or Slack. It goes straight to the Connect apps link.
+- `lab1095-setup` sends links and steps in a normal message before the choice buttons, so links are clickable.
+
 ## [1.1.0] - 2026-12-05
 
 ### New!
@@ -19,6 +26,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Added Gmail, Google Calendar, Google Drive, and Slack connections through Rakazo.
 - Added the LAB1095 avatar as the plugin icon.
 
-[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.0...HEAD
+[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.1...HEAD
+[1.1.1]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.0...lab1095-workspace@1.1.1
 [1.1.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.0.0...lab1095-workspace@1.1.0
 [1.0.0]: https://github.com/lab1095/lab1095-marketplace/releases/tag/lab1095-workspace@1.0.0
