@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-18
+
+### Added
+
+- Google Docs, Google Sheets, and Google Slides servers, served from the single host `https://mcp.lab1095.dev/<tool>`.
+
 ## [1.1.1] - 2026-12-05
 
 ### Fixed

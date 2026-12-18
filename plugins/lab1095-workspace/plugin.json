@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lab1095-workspace",
-  "version": "1.1.1",
-  "description": "Connect to LAB1095 email, calendar, Drive, and Slack through Rakazo.",
+  "version": "1.2.0",
+  "description": "Connect to LAB1095 email, calendar, Drive, Docs, Sheets, Slides, and Slack through Rakazo.",
   "author": {
     "name": "LAB1095"
   },
