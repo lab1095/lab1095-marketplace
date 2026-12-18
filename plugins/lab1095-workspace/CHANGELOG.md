@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-18
+
+### Fixed
+
+- The Claude Code manifests now include Google Docs, Google Sheets, and Google Slides, matching 1.2.0.
+
 ## [1.2.0] - 2026-12-18
 
 ### Added
@@ -32,7 +38,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Added Gmail, Google Calendar, Google Drive, and Slack connections through Rakazo.
 - Added the LAB1095 avatar as the plugin icon.
 
-[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.1...HEAD
+[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.2.1...HEAD
+[1.2.1]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.2.0...lab1095-workspace@1.2.1
+[1.2.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.1...lab1095-workspace@1.2.0
 [1.1.1]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.1.0...lab1095-workspace@1.1.1
 [1.1.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-workspace@1.0.0...lab1095-workspace@1.1.0
 [1.0.0]: https://github.com/lab1095/lab1095-marketplace/releases/tag/lab1095-workspace@1.0.0

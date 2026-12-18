@@ -15,6 +15,18 @@
     "slack": {
       "type": "http",
       "url": "https://slack-mcp.lab1095.dev/mcp"
+    },
+    "google-docs": {
+      "type": "http",
+      "url": "https://mcp.lab1095.dev/docs"
+    },
+    "google-sheets": {
+      "type": "http",
+      "url": "https://mcp.lab1095.dev/sheets"
+    },
+    "google-slides": {
+      "type": "http",
+      "url": "https://mcp.lab1095.dev/slides"
     }
   }
 }
