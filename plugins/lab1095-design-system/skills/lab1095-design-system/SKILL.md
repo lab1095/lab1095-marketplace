@@ -4,7 +4,7 @@ description: MANDATORY before creating, editing or reviewing any LAB1095 corpora
 license: Proprietary - LAB1095
 metadata:
   brand: LAB1095
-  version: "2.0.0"
+  version: "2.1.0"
   spec: agentskills-v1
   portability: vendor-agnostic
 ---
@@ -32,6 +32,7 @@ When those directories are unavailable (Rakazo installs only the skill text), us
    - For texts, titles and CTAs: `references/voice-and-copy.md`
    - For UI, graphics or animations: `references/components-and-motion.md`
    - For specific delivery layout: `references/surfaces-and-channels.md`
+   - **For any PDF:** `references/pdf-report.md` (mandatory standard layout, measurements and ready HTML template)
 3. **Load the plugin's official tokens and assets when available:**
    - **Web / HTML / Slidev / PDF via HTML:** import `tokens/fonts.css`, `tokens/tokens.css` and `tokens/base.css` (or `tokens/tailwind-v4.css` in Tailwind v4).
    - **Other ecosystems (PPTX, Figma, Python/ReportLab, Typst, Mobile, Style Dictionary):** consume `tokens/lab1095.tokens.json` (W3C DTCG open standard).
@@ -99,7 +100,8 @@ lab1095-design-system/                   ← Plugin root
         ├── foundations.md              ← Palette, typography, and accessibility
         ├── voice-and-copy.md           ← Voice and examples
         ├── components-and-motion.md    ← Components, data visualization, motion
-        └── surfaces-and-channels.md    ← Channel playbooks
+        ├── surfaces-and-channels.md    ← Channel playbooks
+        └── pdf-report.md               ← Standard PDF layout and HTML template
 ```
 
 ---
@@ -123,7 +125,7 @@ lab1095-design-system/                   ← Plugin root
 - [ ] **Highlight:** bold as main emphasis; maximum **1 colored word per title** (`#2D4B9B` in light, `#14ABDD` in dark).
 - [ ] **Brand:** Official PNG suitable for background (`color` / `white` / `-bg`), clear space `0.5×`, minimal `96 px` / `24 px`, zero redrawn padlock SVG.
 - [ ] **Typography:** Avenir Next LT Pro (or free fallback DM Sans / Inter when the licensed font is unavailable), correct case convention per element, zero serifs.
-- [ ] **Channel:** follows the corresponding playbook in `references/surfaces-and-channels.md` (e.g.: Lock-Slider in social; margins/page breaks in PDF; `44 px` targets and focus in web; header/footer in slides).
+- [ ] **Channel:** follows the corresponding playbook in `references/surfaces-and-channels.md` (e.g.: Lock-Slider in social; `references/pdf-report.md` layout, header, footer and page breaks in PDF; `44 px` targets and focus in web; header/footer in slides).
 - [ ] **Voice:** PT-BR direct, `"we"` → `"you"`, never `"I"`, zero emojis outside of social captions, sources cited in the data.
 - [ ] **Contrast and accessibility:** WCAG AA (`≥ 4.5:1` normal text), `prefers-reduced-motion` respected on animated screens.
 - [ ] **Automatic audit (when applicable):** `node <plugin-root>/scripts/audit-brand.mjs <target>` returns `PASS`.

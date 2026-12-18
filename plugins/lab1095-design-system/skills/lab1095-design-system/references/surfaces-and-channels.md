@@ -24,6 +24,8 @@ How to apply LAB1095's visual identity to any corporate delivery — maintaining
 
 *(Word, Google Docs, HTML→PDF/WeasyPrint, Typst, LaTeX, InDesign)*
 
+**Every PDF follows `pdf-report.md`:** exact measurements and a ready HTML template that renders the standard LAB1095 report. The rules below also apply to Word and Google Docs.
+
 - **Format:** `A4` (`210 × 297 mm`, `20 mm` side margins, `22 mm` top/footer) or `Letter`.
 - **Executive cover:**
   - Range `--grad-brand` from `5–6 pt` at the top of the page.

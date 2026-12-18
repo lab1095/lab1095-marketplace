@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-18
+
+### New!
+
+- Added the standard PDF report layout: exact measurements and a ready HTML template (cover, overview table, detail pages with score card, running header and footer with page numbers). Every LAB1095 PDF now follows it.
+
 ## [1.1.0] - 2026-12-04
 
 ### New!
@@ -28,6 +34,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Added the design system skill, tokens, assets, and brand audit.
 - Renamed the plugin to lab1095-design-system and added an Antigravity manifest.
 
-[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.1.0...HEAD
+[Unreleased]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.2.0...HEAD
+[1.2.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.1.0...lab1095-design-system@1.2.0
 [1.1.0]: https://github.com/lab1095/lab1095-marketplace/compare/lab1095-design-system@1.0.0...lab1095-design-system@1.1.0
 [1.0.0]: https://github.com/lab1095/lab1095-marketplace/releases/tag/lab1095-design-system@1.0.0
