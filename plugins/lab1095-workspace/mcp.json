@@ -1,33 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "gmail": {
+    "google": {
       "type": "streamable-http",
-      "url": "https://gmail-mcp.lab1095.dev/mcp/v1"
-    },
-    "google-calendar": {
-      "type": "streamable-http",
-      "url": "https://calendar-mcp.lab1095.dev/mcp/v1"
-    },
-    "google-drive": {
-      "type": "streamable-http",
-      "url": "https://drive-mcp.lab1095.dev/mcp/v1"
+      "url": "https://mcp.lab1095.dev/google"
     },
     "slack": {
       "type": "streamable-http",
       "url": "https://slack-mcp.lab1095.dev/mcp"
-    },
-    "google-docs": {
-      "type": "streamable-http",
-      "url": "https://mcp.lab1095.dev/docs"
-    },
-    "google-sheets": {
-      "type": "streamable-http",
-      "url": "https://mcp.lab1095.dev/sheets"
-    },
-    "google-slides": {
-      "type": "streamable-http",
-      "url": "https://mcp.lab1095.dev/slides"
     }
   }
 }

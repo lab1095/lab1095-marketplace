@@ -1,6 +1,6 @@
 ---
 name: lab1095-setup
-description: Guided first-time setup of this LAB1095 bot, one step at a time - sign in to Gmail, Google Calendar, Google Drive and Slack, create the two daily routines, add LAB1095 instructions, connect WhatsApp Web, and run a first test. Use only when the user asks to set up this bot itself, such as "me ajuda a configurar", "configurar o bot", "primeiros passos", "setup" or /lab1095-setup. Not for configuring other software, files, a single routine or an unrelated app.
+description: Guided first-time setup of this LAB1095 bot, one step at a time - sign in to Google (Gmail, Calendar, Drive, Docs, Sheets, Slides) and Slack, create the two daily routines, add LAB1095 instructions, connect WhatsApp Web, and run a first test. Use only when the user asks to set up this bot itself, such as "me ajuda a configurar", "configurar o bot", "primeiros passos", "setup" or /lab1095-setup. Not for configuring other software, files, a single routine or an unrelated app.
 ---
 
 # LAB1095 bot setup
@@ -9,7 +9,7 @@ Walk a new LAB1095 user through setting up this bot.
 
 The steps, always in this order:
 
-1. Apps: Gmail, Google Calendar, Google Drive and Slack.
+1. Apps: Google (one sign-in for Gmail, Calendar, Drive, Docs, Sheets and Slides) and Slack.
 2. Routines: the morning sweep and the end-of-day wrap-up.
 3. Instructions (optional).
 4. WhatsApp.
@@ -31,7 +31,7 @@ The steps, always in this order:
 - **Read-only during setup.** Never send, reply, forward, react, delete or archive anything in Gmail, Slack or WhatsApp. In steps 1 to 4, don't call app tools to read email or messages.
 - **Routines and instructions come before any screen work.** WhatsApp is step 4 for this reason.
 - **Links and steps go in a normal message.** Write any link, path or list of steps in your reply text, before the `ask_user` call. `ask_user` shows its `detail` as plain text, so links there can't be clicked. Keep the `ask_user` question short and link-free.
-- **Never use connect cards for the 4 apps.** Gmail, Google Calendar, Google Drive and Slack come from the LAB1095 Workspace plugin. Never call `connect_app`, `add_mcp_server` or `remove_mcp_server` for them, even if a tool suggests it. Always give the Connect apps link from step 1.
+- **Never use connect cards for the 2 apps.** Google and Slack come from the LAB1095 Workspace plugin. Never call `connect_app`, `add_mcp_server` or `remove_mcp_server` for them, even if a tool suggests it. Always give the Connect apps link from step 1.
 - **Skipping is fine.** If the user skips a step, mark it ⏭ in the checklist, say it in one line, and `ask_user` to continue to the next step. Never end a turn without a way forward.
 - **Off-topic questions:** answer briefly, then offer to resume the setup.
 
@@ -45,9 +45,7 @@ The first time, send a short intro: 5 steps, about 10 minutes, and nothing is se
 
 | Source group | App |
 |---|---|
-| `lab1095-workspace: gmail` | Gmail |
-| `lab1095-workspace: google-calendar` | Google Calendar |
-| `lab1095-workspace: google-drive` | Google Drive |
+| `lab1095-workspace: google` | Google (Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides) |
 | `lab1095-workspace: slack` | Slack |
 
 A group name may end with a suffix in parentheses. Match on the start of the name.
@@ -62,7 +60,7 @@ A group name may end with a suffix in parentheses. Match on the start of the nam
 - Open https://agents.lab1095.dev/app?integrations
 - Search for `LAB1095` and open **LAB1095 Workspace**.
 - Click **Sign in** on each app that has ✗, one at a time.
-  - Gmail, Google Calendar, Google Drive: pick the **@lab1095.com.br** account, then **Continue**, then **Allow** at the bottom of the page.
+  - Google: pick the **@lab1095.com.br** account, then **Continue**, then **Allow** at the bottom of the page. This one sign-in covers Gmail, Calendar, Drive, Docs, Sheets and Slides.
   - Slack: check that the workspace is **LAB1095**, then **Allow**.
 - Each row shows a green ✓ when it's done.
 
@@ -73,7 +71,7 @@ Then `ask_user` with only the short question "Tell me when you're done", no link
 - **"Done":** check again from scratch and show the new list. Rakazo doesn't tell you when a sign-in finishes, so only this re-check counts.
 - **Still ✗ after two rounds:** use the Troubleshooting section.
 
-**If all 4 are ✓,** say so and `ask_user` with "Continue to routines" and "Stop here".
+**If both are ✓,** say so and `ask_user` with "Continue to routines" and "Stop here".
 
 ## Step 2: Routines
 
@@ -142,7 +140,7 @@ Translate the block into Brazilian Portuguese, keeping the `## LAB1095` heading 
 ```text
 ## LAB1095
 - Reply in Brazilian Portuguese, short and direct.
-- Sources: Gmail, Google Calendar, Google Drive and Slack (LAB1095 Workspace plugin), and the WhatsApp Web on this computer.
+- Sources: Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides and Slack (LAB1095 Workspace plugin), and the WhatsApp Web on this computer.
 - Never send, reply to, forward, react to, delete or archive anything without my explicit OK for that message. Drafts stay here in the chat.
 - On WhatsApp, don't open unread chats: use only the preview in the chat list.
 - Before treating something as a pending item, understand the context and quote the passage that shows it is mine. Jokes, social chat and automated alerts are not pending items. When in doubt, don't flag it.
@@ -204,9 +202,7 @@ Tell the user once:
 Before showing the checklist, re-check the app tools (as in step 1), `schedule_list`, your instructions (`update_bot` read) and the WhatsApp result from step 4. Then, in a normal message (not inside `ask_user`), show one line each, translated:
 
 ```text
-✓ Gmail
-✓ Google Calendar
-✓ Google Drive
+✓ Google (Gmail, Calendar, Drive, Docs, Sheets, Slides)
 ✓ Slack
 ✓ Routine: morning sweep (Mon–Fri, 8:15)
 ✓ Routine: end of day (Mon–Fri, 17:45)
